@@ -96145,6 +96145,2136 @@
     "scadenza": "2027-01-28",
     "scartata": "fuori regione"
   },
+  "T889955-2026": {
+    "cig": null,
+    "ente": "COMUNE DI CERNUSCO SUL NAVIGLIO",
+    "importo": null,
+    "luogo": "Cernusco Sul Naviglio",
+    "oggetto": "Servizi di piantagione e manutenzione di zone verdi – PROCEDURA APERTA PER L’APPALTO DEL SERVIZIO DI MANUTENZIONE DEL VERDE PUBBLICO NEL COMUNE DI CERNUSCO SUL NAVIGLIO - ZONA 1 – “TERRITORIO”.",
+    "prima_vista": "2026-12-22T14:03:04.880098+00:00",
+    "scadenza": "2027-02-15",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890043-2026": {
+    "cig": null,
+    "ente": "IN.VA. S.P.A.",
+    "importo": null,
+    "luogo": "Brissogne",
+    "oggetto": "Noleggio di elicotteri con equipaggio – RAVDA - ELICOTTERI",
+    "prima_vista": "2026-12-22T14:03:04.880118+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890051-2026": {
+    "cig": null,
+    "ente": "ASL Rieti",
+    "importo": null,
+    "luogo": "Rieti",
+    "oggetto": "Dispositivi e prodotti medici vari – AQ DM CHIRURGIA VASCOLARE 2025",
+    "prima_vista": "2026-12-22T14:03:04.880134+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890067-2026": {
+    "cig": null,
+    "ente": "Azienda Regionale per l'Innovazione e gli Acquisti S.p.A.",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi di piantagione e manutenzione di zone verdi – Manutenzione Aree Verdi in favore degli Enti del SIREG di cui alla l.r. n. 30/2006",
+    "prima_vista": "2026-12-22T14:03:04.880144+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890092-2026": {
+    "cig": null,
+    "ente": "AZIENDA ULSS N. 3 SERENISSIMA",
+    "importo": null,
+    "luogo": "VENEZIA",
+    "oggetto": "Servizi ospedalieri e affini – Servizio medico per la gestione dei codici minori e la medicalizzazione SUEM 118 per le esigenze delle UUOOCC Pronto Soccorso dei Presidi Ospedalieri di Venezia e Mirano",
+    "prima_vista": "2026-12-22T14:03:04.880154+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890102-2026": {
+    "cig": null,
+    "ente": "AZIENDA ULSS N. 4 VENETO ORIENTALE",
+    "importo": null,
+    "luogo": "SAN DONA' DI PIAVE",
+    "oggetto": "Apparecchiature mediche – FORNITURA DI UN SISTEMA DI MONITORAGGIO PAZIENTE MULTIPARAMETRICO CENTRALIZZATO COMPLETO DI TELEMETRIE",
+    "prima_vista": "2026-12-22T14:03:04.880162+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890176-2026": {
+    "cig": null,
+    "ente": "AZIENDA ULSS N. 8 BERICA",
+    "importo": null,
+    "luogo": "VICENZA",
+    "oggetto": "Sistemi diagnostici – Fornitura in service di sistemi analitici completi per l’esecuzione di determinazioni sieroimmunologiche in fabbisogno all’U.O.C. di Microbiologia dell’Azienda Ulss n. 8 Berica",
+    "prima_vista": "2026-12-22T14:03:04.880170+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890177-2026": {
+    "cig": null,
+    "ente": "Enac Servizi S.r.l. Unipersonale",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di prevenzione degli incendi – Procedura aperta, ai sensi dell'articolo 71 del d.lgs. 36/2023, per l'affidamento del servizio di Referente Operativo presso gli aeroporti di Roma Urbe e Rieti, comprensivo del presidio di primo intervento di soccorso e lotta antincendio e connesse attività aeroportuali.",
+    "prima_vista": "2026-12-22T14:03:04.880180+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890191-2026": {
+    "cig": null,
+    "ente": "Regione Autonoma della Sardegna",
+    "importo": null,
+    "luogo": "Cagliari",
+    "oggetto": "Materiali medici – Medicazioni Speciali Ed.1",
+    "prima_vista": "2026-12-22T14:03:04.880187+00:00",
+    "scadenza": "2027-02-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890199-2026": {
+    "cig": null,
+    "ente": "Comune di Milano",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi di agenzie di stampa – Appalti 40-46/2026 - Affidamento, in sette lotti, dei servizi in abbonamento ai notiziari delle Agenzie di Stampa",
+    "prima_vista": "2026-12-22T14:03:04.880194+00:00",
+    "scadenza": "2027-01-11",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890202-2026": {
+    "cig": null,
+    "ente": "Comune di Porto Sant'Elpidio",
+    "importo": null,
+    "luogo": "Porto Sant'Elpidio",
+    "oggetto": "Servizi di assistenza sociale senza alloggio – SUA p/c Comune di Porto Sant’Elpidio: affidamento della \"GESTIONE DEL SERVIZIO DI EDUCATIVA TERRITORIALE DEI COMUNI DELL’AMBITO TERRITORIALE SOCIALE XX, DI N° 4 CENTRI DI AGGREGAZIONE GIOVANILE CIG: BD3675D7C4",
+    "prima_vista": "2026-12-22T14:03:04.880201+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890207-2026": {
+    "cig": null,
+    "ente": "Area Contratti e Servizi",
+    "importo": null,
+    "luogo": "ANCONA (AN)",
+    "oggetto": "Lampade ed accessori per illuminazione – CONCEPT ANCONA CAPITALE DELLA CULTURA 2028. NUOVA ILLUMINAZIONE ARCHITETTURALE DI EDIFICI PUBBLICI E MONUMENTI NUOVA ILLUMINAZIONE STRADALE DI STRADE URBANE, PERCORSI PEDONALI, ROTATORIE STRADALI - SVOLGIMENTO PROCEDURA DI GARA EUROPEA APERTA PER LAFFIDAMENTO ACCORDO QUADRO DI DURATA TRIENNALE CON UN UNICO OPERATORE ECONOMICO PER LA FORNITURA DI CORPI ILLUM",
+    "prima_vista": "2026-12-22T14:03:04.880210+00:00",
+    "scadenza": "2027-02-16",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890211-2026": {
+    "cig": null,
+    "ente": "A.M.B. S.p.a.",
+    "importo": null,
+    "luogo": "Bagheria",
+    "oggetto": "Autoveicoli per la raccolta di rifiuti – Procedura aperta di cui all’art. 71 del D. Lgs. 31 marzo 2023, n. 36 in modalità telematica mediante il criterio dell’offerta economicamente più vantaggiosa per l’affidamento della fornitura di automezzi mediante noleggio senza conducente con la formula del full – service, da destinare alla raccolta e trasporto dei rifiuti solidi urbani nel comune di Bagher",
+    "prima_vista": "2026-12-22T14:03:04.880219+00:00",
+    "scadenza": "2027-01-11",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890225-2026": {
+    "cig": null,
+    "ente": "ASL LE",
+    "importo": null,
+    "luogo": "Lecce",
+    "oggetto": "Apparecchiature mediche, prodotti farmaceutici e per la cura personale – Gara Neuroendoscopio",
+    "prima_vista": "2026-12-22T14:03:04.880226+00:00",
+    "scadenza": "2027-01-31",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890234-2026": {
+    "cig": null,
+    "ente": "Azienda Napoletana Mobilità SpA",
+    "importo": null,
+    "luogo": "Napoli",
+    "oggetto": "Servizi di sicurezza – # Pratica 260765/PSG. Accordo quadro per Servizio di contazione e accredito valori derivanti dalla sosta presso Istituto di credito di ANM",
+    "prima_vista": "2026-12-22T14:03:04.880232+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890245-2026": {
+    "cig": null,
+    "ente": "Autostrada Brescia Verona Vicenza Padova SPA",
+    "importo": null,
+    "luogo": "VERONA (VR)",
+    "oggetto": "Materiali per segnaletica – G00392_2026 - FORNITURA DI SEGNALETICA VERTICALE AUTOSTRADALE, COMPLEMENTARE ED IN POLIETILENE.",
+    "prima_vista": "2026-12-22T14:03:04.880239+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890280-2026": {
+    "cig": null,
+    "ente": "Provincia di Varese",
+    "importo": null,
+    "luogo": "Varese",
+    "oggetto": "Servizi assicurativi – Provincia di Varese - servizi assicurativi suddivisi in n. 3 lotti - durata 5 anni (lotto 1)",
+    "prima_vista": "2026-12-22T14:03:04.880245+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890281-2026": {
+    "cig": null,
+    "ente": "COMUNE DI OLBIA",
+    "importo": null,
+    "luogo": "OLBIA",
+    "oggetto": "Servizi di assistenza sociale e servizi affini – AFFIDAMENTO DEL SERVIZIO EDUCATIVO TERRITORIALE COMUNALE",
+    "prima_vista": "2026-12-22T14:03:04.880251+00:00",
+    "scadenza": "2027-01-04",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890289-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI PERUGIA",
+    "importo": null,
+    "luogo": "PERUGIA",
+    "oggetto": "Servizi di movimentazione e magazzinaggio – PROCEDURA APERTA, SOPRA SOGLIA EUROUNITARIA, AI SENSI E PER GLI EFFETTI DELL’ART. 71 DEL D.LGS. N. 36/2023 E S.M.I., PER L’AFFIDAMENTO IN APPALTO DEI SERVIZI DI LOGISTICA, FACCHINAGGIO, MAGAZZINAGGIO E SERVIZI VARI DA SVOLGERE PRESSO LA FARMACIA COMUNALE N. 2.",
+    "prima_vista": "2026-12-22T14:03:04.880260+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890343-2026": {
+    "cig": null,
+    "ente": "Brianzacque S.r.l.",
+    "importo": null,
+    "luogo": "MONZA",
+    "oggetto": "Apparecchi distributori – Fornitura E Posa In Opera Di Casette Dell’acqua Sul Territorio Della Provincia Di Monza E Della Brianza",
+    "prima_vista": "2026-12-22T14:03:04.880267+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890366-2026": {
+    "cig": null,
+    "ente": "Agenzia per i contratti pubblici – ACP - Stazione unica appaltante Lavori",
+    "importo": null,
+    "luogo": "Bolzano / Bozen",
+    "oggetto": "Lavori generali di costruzione di edifici – AOV SUA L 39_2026 Demolizione e ricostruzione della zona sportiva Plans e costruzione di un centro autogestito per la gioventú e di una caserma dei vigili del fuoco",
+    "prima_vista": "2026-12-22T14:03:04.880596+00:00",
+    "scadenza": "2027-02-22",
+    "scartata": "fuori regione"
+  },
+  "T890378-2026": {
+    "cig": null,
+    "ente": "Comune di Gorgonzola",
+    "importo": null,
+    "luogo": "GORGONZOLA",
+    "oggetto": "Servizi di piantagione e manutenzione di zone verdi – MANUTENZIONE ORDINARIA E STRAORDINARIA DELLE AREE VERDI PUBBLICHE E DEL PATRIMONIO ARBOREO COMUNALE",
+    "prima_vista": "2026-12-22T14:03:04.880607+00:00",
+    "scadenza": "2027-02-05",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890384-2026": {
+    "cig": null,
+    "ente": "UNIONE DEI COMUNI MONTEDORO - UFFICIO GESTIONE GARE",
+    "importo": null,
+    "luogo": "FAGGIANO",
+    "oggetto": "Servizi di pulizia – Procedura di gara aperta per l’affidamento del servizio di manutenzione ordinaria degli immobili comunali, del verde pubblico, delle strade comunali e della segnaletica stradale, assistenza allestimento spazi e locali elettorali del Comune di Latiano (BR",
+    "prima_vista": "2026-12-22T14:03:04.880617+00:00",
+    "scadenza": "2027-01-22",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890388-2026": {
+    "cig": null,
+    "ente": "COMUNE DI BOLOGNA",
+    "importo": null,
+    "luogo": "Bologna",
+    "oggetto": "Prodotti alimentari e prodotti secchi vari – Derrate alimentari per nidi d'infanzia",
+    "prima_vista": "2026-12-22T14:03:04.880625+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890395-2026": {
+    "cig": null,
+    "ente": "AZIENDA USL DELLA ROMAGNA",
+    "importo": null,
+    "luogo": "Ravenna",
+    "oggetto": "Servizi di mensa – SERVIZIO SOSTITUTIVO DI MENSA (MENSA DIFFUSA)",
+    "prima_vista": "2026-12-22T14:03:04.880632+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890409-2026": {
+    "cig": null,
+    "ente": "AZIENDA USL DI BOLOGNA",
+    "importo": null,
+    "luogo": "Bologna",
+    "oggetto": "Servizi di gestione bar – Concessione bar ospedale Porretta",
+    "prima_vista": "2026-12-22T14:03:04.880638+00:00",
+    "scadenza": "2027-02-16",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890412-2026": {
+    "cig": null,
+    "ente": "Autorità di Sistema Portuale del Mar Ligure Orientale",
+    "importo": null,
+    "luogo": "La Spezia",
+    "oggetto": "Servizi di gestione di porti – Richiesta di rilascio concessione ex art. 36 del C.d.N. relativa ad uno specchio acqueo aggiuntivo, adiacente a quello già in concessione, di mq. 7.867,50 mq., avente la medesima scadenza dell’atto formale n. 96/2014 - richiedente Lotti S.p.A.",
+    "prima_vista": "2026-12-22T14:03:04.880646+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890425-2026": {
+    "cig": null,
+    "ente": "A.P.M. S.p.A. Azienda Pluriservizi Macerata",
+    "importo": null,
+    "luogo": "Macerata",
+    "oggetto": "Servizi di trasporto di rifiuti – PROCEDURA APERTA EUROPEA CRITERIO DEL PREZZO PI&#217; BASSO PER IL SERVIZIO DI CARICAMENTO, PRELIEVO, TRASPORTO, SMALTIMENTO E/O RECUPERO FINALE (DISCARICA E COMPOSTAGGIO) (LOTTO 1 ) E (LOTTO 2 ) PER UN TOTALE DI 12 MESI FINO AL 31.12.2027",
+    "prima_vista": "2026-12-22T14:03:05.049053+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890433-2026": {
+    "cig": null,
+    "ente": "COMUNE DI BOLOGNA",
+    "importo": null,
+    "luogo": "Bologna",
+    "oggetto": "Prodotti alimentari e prodotti secchi vari – Derrate alimentari per nidi d'infanzia",
+    "prima_vista": "2026-12-22T14:03:05.049079+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890435-2026": {
+    "cig": null,
+    "ente": "COMUNE DI CERNUSCO SUL NAVIGLIO",
+    "importo": null,
+    "luogo": "Cernusco Sul Naviglio",
+    "oggetto": "Servizi di piantagione e manutenzione di zone verdi – PROCEDURA APERTA PER L’APPALTO DEL SERVIZIO DI MANUTENZIONE DEL VERDE PUBBLICO NEL COMUNE DI CERNUSCO SUL NAVIGLIO - ZONA 2 – “FASCIA DEL NAVIGLIO”",
+    "prima_vista": "2026-12-22T14:03:05.049092+00:00",
+    "scadenza": "2027-02-11",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890438-2026": {
+    "cig": null,
+    "ente": "Regione Marche",
+    "importo": null,
+    "luogo": "ANCONA (AN)",
+    "oggetto": "Servizi di tesoreria – Gara europea a procedura aperta per l'affidamento del servizio di tesoreria - II Edizione",
+    "prima_vista": "2026-12-22T14:03:05.049100+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890452-2026": {
+    "cig": null,
+    "ente": "Ravenna Civitas Cruise Port S.r.l.",
+    "importo": null,
+    "luogo": "Ravenna",
+    "oggetto": "Lavori di costruzione di edifici commerciali, magazzini ed edifici industriali, edifici per i trasporti – Esecuzione dei lavori di costruzione della Nuova Stazione Marittima nel Porto di Ravenna (RA) in concessione a Ravenna Civitas Cruise Port S.r.l. (RCCP).",
+    "prima_vista": "2026-12-22T14:03:05.049157+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T890466-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI FOGGIA",
+    "importo": null,
+    "luogo": "FOGGIA (FG)",
+    "oggetto": "Servizi scolastici vari – GARA N. 3292/2026 - S.U.A. - COMUNE DI SAN SEVERO - PROCEDURA APERTA, AI SENSI DELL'ART. 71 DEL D.LGS. N. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO, AI SENSI DELL'ART. 59 DEL D. LGS N. 36/2023, PER L'AFFIDAMENTO DEL SERVIZIO DI INTEGRAZIONE SCOLASTICA, DEGLI ALUNNI FREQUENTANTI LE SCUOLE DELLINFANZIA, PRIMARIE E SECONDARIE",
+    "prima_vista": "2026-12-22T14:03:05.049169+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890538-2026": {
+    "cig": null,
+    "ente": "CONSIP SPA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Computer modello desktop – Procedura aperta per l’affidamento di un Accordo Quadro per la fornitura di personal computer desktop, monitor e servizi connessi - ID 3050",
+    "prima_vista": "2026-12-22T14:03:05.049178+00:00",
+    "scadenza": "2027-02-10",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890540-2026": {
+    "cig": null,
+    "ente": "Federazione dei Comuni del Camposampierese",
+    "importo": null,
+    "luogo": "Camposampiero",
+    "oggetto": "Servizi cimiteriali – Procedura aperta, con carattere d&#8217;urgenza, per l&#8217;affidamento della gestione dei servizi cimiteriali, per conto del Comune di Pederobba (TV) - CIG BE0460805B.",
+    "prima_vista": "2026-12-22T14:03:05.049187+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890550-2026": {
+    "cig": null,
+    "ente": "Comune di Ravenna - GARE_SERVIZI GENERALI AREA INFCIV",
+    "importo": null,
+    "luogo": "RAVENNA (RA)",
+    "oggetto": "Lavori di costruzione per ponti – AVVIO CONSULTAZIONE PRELIMINARE DI MERCATO AI SENSI DELLART 77 DEL D.LGS 36/2023 AL FINE DI CONOSCERE L'ASSETTO DEI MERCATI DI RIFERIMENTO, ACQUISIRE INFORMAZIONI TECNICHE ED OPERATIVE E VERIFICARNE LA RISPONDENZA ALLE ESIGENZE DELL'ENTE IN MERITO ALLA URGENTE REALIZZAZIONE DI UN PONTE DI ATTRAVERSAMENTO DEL CANALE MAGNI QUALE VIABILITA' TEMPORANEA LUNGO LA VIA BA",
+    "prima_vista": "2026-12-22T14:03:05.049225+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T890668-2026": {
+    "cig": null,
+    "ente": "UNIVERSITA' DEGLI STUDI DI FIRENZE - Dirigente Area Affari Generali E Legali e Centrale Acquisti",
+    "importo": null,
+    "luogo": "Firenze",
+    "oggetto": "Lavori edili e di muratura – G013_2024 - Gara europea a procedura aperta per la progettazione esecutiva ed esecuzione dei lavori del “Nuovo Plesso Didattico nel Campus Ospedaliero Universitario Careggi”",
+    "prima_vista": "2026-12-22T14:03:05.049273+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T890676-2026": {
+    "cig": null,
+    "ente": "CONSIGLIO NAZIONALE DELLE RICERCHE - ISTITUTO PER LA BIOECONOMIA",
+    "importo": null,
+    "luogo": "Sesto Fiorentino",
+    "oggetto": "Strumenti di misurazione – Acquisto sistema FLOX",
+    "prima_vista": "2026-12-22T14:03:05.049281+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890677-2026": {
+    "cig": null,
+    "ente": "COMUNE DI PALMA CAMPANIA",
+    "importo": null,
+    "luogo": "PALMA CAMPANIA",
+    "oggetto": "Servizi di installazione di attrezzature elettriche – Comune di PALMA CAMPANIA (NA): Procedura aperta ai sensi dell'art.71 del D.Lgs.36/2023 per l'AFFIDAMENTO DEL SERVIZIO DI NOLEGGIO, MONTAGGIO E SMONTAGGIO PER IL TRIENNIO 2026/2027- 2027/2028 E 2028/2029 LUMINARIE PERSONALIZZATE A LED PER LE FESTIVITA' CIG: BD0CC76F61",
+    "prima_vista": "2026-12-22T14:03:05.049290+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890711-2026": {
+    "cig": null,
+    "ente": "ROMA CAPITALE - DIPARTIMENTO ATTUAZIONE URBANISTICA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di progettazione architettonica – Ponte della Cultura",
+    "prima_vista": "2026-12-22T14:03:05.049297+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890761-2026": {
+    "cig": null,
+    "ente": "IRCCS Istituto Tumori “Giovanni Paolo II”",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Sistemi diagnostici – Gara service sistema diagnostico per HPV",
+    "prima_vista": "2026-12-22T14:03:05.049304+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890790-2026": {
+    "cig": null,
+    "ente": "Azienda Regionale per l'Innovazione e gli Acquisti S.p.A.",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Ausili medici – ARIA_2026_040 L'appalto ha ad oggetto la stipula di un Accordo quadro, per ciascun lotto, per la fornitura di dispositivi per aferesi e servizi connessi",
+    "prima_vista": "2026-12-22T14:03:05.049312+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890816-2026": {
+    "cig": null,
+    "ente": "Autorità di Sistema Portuale del Mare di Sardegna - DIREZIONE TECNICA SUD",
+    "importo": null,
+    "luogo": "Cagliari",
+    "oggetto": "Manutenzione di impianti di illuminazione pubblica e semafori – SERVIZIO DI MANUTENZIONE DELLIMPIANTO DI ILLUMINAZIONE DELLE PARTI COMUNI PORTUALI DEL PORTO DI ARBATAX PER TRE ANNI",
+    "prima_vista": "2026-12-22T14:03:05.049321+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890818-2026": {
+    "cig": null,
+    "ente": "COMUNE DI LUCCA - U.O B1 CENTRALE UNICA DI COMMITTENZA, PROVVEDITORATO, ECONOMATO E CONTRATTI",
+    "importo": null,
+    "luogo": "Lucca",
+    "oggetto": "Servizi di assistenza sociale per bambini e giovani – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI SUPPORTO AL CENTRO AFFIDI DELLA PIANA DI LUCCA E CENTRO ADOZIONI, E POTENZIAMENTO DELL’ÉQUIPE MULTIDISCIPLINARE - CUI S00378210462202600012",
+    "prima_vista": "2026-12-22T14:03:05.049329+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890902-2026": {
+    "cig": null,
+    "ente": "AGENZIA DELLE ENTRATE",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Organizzazione di corsi di lingue – PROCEDURA APERTA AI SENSI DELL'ART 71 DEL DLGS 31 MARZO 2023 N 36 PER AFFIDAMENTO DEL SERVIZIO DI EROGAZIONE DI CORSI DI LINGUE STRANIERE IN MODALITA' BLENDED LEARNING PER LE ESIGENZE DI AGENZIA DELLE ENTRATE",
+    "prima_vista": "2026-12-22T14:03:05.049337+00:00",
+    "scadenza": "2027-01-10",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890905-2026": {
+    "cig": null,
+    "ente": "TE.AM - Teramo Ambiente",
+    "importo": null,
+    "luogo": "TERAMO",
+    "oggetto": "Sacchi e sacchetti di polietilene per rifiuti – FORNITURA E CONSEGNA DI BUSTE E SACCHETTI PER LA RACCOLTA DIFFERENZIATA EFFETTUATA NEI COMUNI GESTITI DALLA TE.AM. TERAMO AMBIENTE S.P.A.",
+    "prima_vista": "2026-12-22T14:03:05.049344+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890913-2026": {
+    "cig": null,
+    "ente": "UFFICIO TERRITORIALE DEL GOVERNO (UTG EX PREFETTURA) DI FOGGIA",
+    "importo": null,
+    "luogo": "FOGGIA",
+    "oggetto": "Servizi di agenzie di viaggi e servizi affini – Fornitura di titoli di viaggio (biglietti ferroviari, aerei, marittimi e di autobus) per l eventuale rimpatrio di cittadini stranieri a seguito di espulsione, respingimento o per l allontanamento dal territorio nazionale",
+    "prima_vista": "2026-12-22T14:03:05.049353+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890920-2026": {
+    "cig": null,
+    "ente": "Provincia di Monza e della Brianza",
+    "importo": null,
+    "luogo": "Monza",
+    "oggetto": "Schermi video – PROCEDURA APERTA, IN MODALITA’ ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO, PER L’AFFIDAMENTO DELLA FORNITURA A NOLEGGIO DI UN SISTEMA DI MAXISCHERMI DA POSIZIONARE LUNGO IL CIRCUITO DELL’AUTODROMO NAZIONALE MONZA IN OCCASIONE DEL FORMULA 1 GRAN PREMIO D’ITALIA – EDIZIONI DA 2027 A 2030, IN FAVORE DI S.I.A.S. S.P.A. CON IL CRITERIO DELL’OEPV, SULLA BASE DEL MIGLIOR RAPPORTO QUA",
+    "prima_vista": "2026-12-22T14:03:05.049362+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890956-2026": {
+    "cig": null,
+    "ente": "Agenzia Campana per L'Edilizia Residenziale (A.C.E.R)",
+    "importo": null,
+    "luogo": "Napoli",
+    "oggetto": "Servizi di tesoreria – Procedura di gara aperta ai sensi dell art. 71 del d. lgs. n. 36/2023 per l&#8217;affidamento del servizio di tesoreria dell'Agenzia Campana per l&#8217;Edilizia Residenziale, di importo superiore alle soglie di rilevanza europea, con il criterio dell'OEPV.",
+    "prima_vista": "2026-12-22T14:03:05.049371+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890957-2026": {
+    "cig": null,
+    "ente": "VERITAS SPA",
+    "importo": null,
+    "luogo": "VENEZIA",
+    "oggetto": "Servizi di pulizia delle fognature – BS 252-26/EB SERVIZIO DI PULIZIA ED ESPURGO RETI, IMPIANTI E FOGNATURE.",
+    "prima_vista": "2026-12-22T14:03:05.049379+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890962-2026": {
+    "cig": null,
+    "ente": "ASST Ovest Milanese",
+    "importo": null,
+    "luogo": "Legnano",
+    "oggetto": "Sacchetti per l'urina – GARA EUROPEA A PROCEDURA APERTA, AI SENSI DEGLI ARTT. 14 E 71 DEL D.LGS. N. 36/2023, PER L’AGGIUDICAZIONE DELLA FORNITURA DI SACCHE PER RACCOLTA URINA E MATERIALE ACCESSORIO, PER UN PERIODO DI 36 MESI, OCCORRENTE ALL’ASST OVEST MILANESE IN QUALITÀ DI CAPOFILA E A VARI ENTI AGGREGATI",
+    "prima_vista": "2026-12-22T14:03:05.049388+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890975-2026": {
+    "cig": null,
+    "ente": "ALTO TREVIGIANO SERVIZI SPA",
+    "importo": null,
+    "luogo": "MONTEBELLUNA",
+    "oggetto": "Veicoli a motore per trasporto merci – FORNITURA DI N. 15 AUTOMEZZI SUDDIVISA IN 4 LOTTI",
+    "prima_vista": "2026-12-22T14:03:05.049396+00:00",
+    "scadenza": "2027-01-29",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890989-2026": {
+    "cig": null,
+    "ente": "CONSIP SPA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di riparazione e manutenzione di riscaldamenti centrali – Servizio Integrato Energia per le Pubbliche Amministrazioni Centrali (ID 2964)",
+    "prima_vista": "2026-12-22T14:03:05.049404+00:00",
+    "scadenza": "2027-02-09",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T890995-2026": {
+    "cig": null,
+    "ente": "SO.G.AER. SPA",
+    "importo": null,
+    "luogo": "Elmas",
+    "oggetto": "Servizi di riparazione e manutenzione di attrezzature di sicurezza – PROCEDURA NEGOZIATA AI SENSI DELL’ART. 158, COMMA 2, LETT. C), N. 3 DEL D.LGS. N. 36/2023 PER L’AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA E MANUTENZIONE DEGLI APPARATI DI SECURITY RX RAPISCAN E ADEGUAMENTO TECNOLOGICO NECESSARIO AI FINI DELLA CONFORMITÀ ALLA NORMATIVA VIGENTE IN MATERIA DI CYBER SECURITY - AEROPORTO DI CAGLIARI – EL",
+    "prima_vista": "2026-12-22T14:03:05.049413+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891005-2026": {
+    "cig": null,
+    "ente": "Provincia Autonoma di Trento",
+    "importo": null,
+    "luogo": "Trento",
+    "oggetto": "Lavori di costruzione di strade – AT5410-25 OPERA 339-S.S.12 del Brennero: svincolo tra la S.S. 12 e la S.P. 235 in loc. Campotrentino",
+    "prima_vista": "2026-12-22T14:03:05.049443+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T891013-2026": {
+    "cig": null,
+    "ente": "Comune di Palermo",
+    "importo": null,
+    "luogo": "PALERMO (PA)",
+    "oggetto": "Servizi di assistenza sociale per bambini e giovani – SERVIZIO DI ACCOMPAGNAMENTO SOCIO EDUCATIVO NELL' AMBITO DEL PROGETTO ComeTE SOSTENERE PASSIONI, COMPETENZE E DESIDERI DSS 42",
+    "prima_vista": "2026-12-22T14:03:05.049452+00:00",
+    "scadenza": "2027-01-11",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891072-2026": {
+    "cig": null,
+    "ente": "COMUNE DI BOLOGNA",
+    "importo": null,
+    "luogo": "Bologna",
+    "oggetto": "Prodotti alimentari e prodotti secchi vari – Derrate alimentari per nidi d'infanzia",
+    "prima_vista": "2026-12-22T14:03:05.049459+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891077-2026": {
+    "cig": null,
+    "ente": "DIPARTIMENTO DI TECNOLOGIE INNOVATIVE IN MEDICINA & ODONTOIATRIA",
+    "importo": null,
+    "luogo": "chieti",
+    "oggetto": "Servizi di gabinetti odontoiatrici – PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO A.S.O. ASSISTENTI DI STUDIO ODONTOIATRICO C/O IL DIPARTIMENTO DI TECNOLOGIE INNOVATIVE IN MEDICINA & ODONTOIATRIA - DTIM&O - DELLUNIVERSITA DEGLI STUDI G. dANNUNZIO DI CHIETI/PESCARA DURATA TRE ANNI CON OPZIONE DI ESTENSIONE CONTRATTUALE PER ULTERIORI TRE ANNI",
+    "prima_vista": "2026-12-22T14:03:05.049468+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891103-2026": {
+    "cig": null,
+    "ente": "Comune di Crotone",
+    "importo": null,
+    "luogo": "Crotone",
+    "oggetto": "Servizi di assistenza sociale senza alloggio – INDIVIDUAZIONE DEL SOGGETTO GESTORE DEL &#8220;PROGETTO F.O.R.M.A CROTONE: FORMAZIONE, ORIENTAMENTO, MATCHING PER L&#8217;AUTONOMIA&#8221; A VALERE SULLE RISORSE DEL PROGRAMMA NAZIONALE METRO PLUS E CITTA&#8217; MEDIE SUD 2021-2027 &#8211; FONDO FSE+ PRIORIT&#192; 5 OBIETTIVO SPECIFICO 4.8.",
+    "prima_vista": "2026-12-22T14:03:05.049492+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891161-2026": {
+    "cig": null,
+    "ente": "A.P.M. S.p.A. Azienda Pluriservizi Macerata",
+    "importo": null,
+    "luogo": "Macerata",
+    "oggetto": "Servizi di trasporto di rifiuti – PROCEDURA APERTA EUROPEA CRITERIO DEL PREZZO PI&#217; BASSO PER IL SERVIZIO DI CARICAMENTO, PRELIEVO, TRASPORTO, SMALTIMENTO E/O RECUPERO FINALE (DISCARICA E COMPOSTAGGIO) (LOTTO 1 ) E (LOTTO 2 ) PER UN TOTALE DI 12 MESI FINO AL 31.12.2027",
+    "prima_vista": "2026-12-22T14:03:05.049504+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891187-2026": {
+    "cig": null,
+    "ente": "Comando Generale dell'Arma dei Carabinieri - Direzione Approvvigionamenti - Servizio Appalti",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Rivelatori di metallo – Fornitura di 1.640 metal detector manuali",
+    "prima_vista": "2026-12-22T14:03:05.049511+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891252-2026": {
+    "cig": null,
+    "ente": "SAV.NO. SPA",
+    "importo": null,
+    "luogo": "CONEGLIANO (TV)",
+    "oggetto": "Sacchi e sacchetti di polietilene per rifiuti – Procedura aperta per la fornitura di sacchetti per la raccolta domiciliare di rifiuti urbani-2026",
+    "prima_vista": "2026-12-22T14:03:05.049519+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891271-2026": {
+    "cig": null,
+    "ente": "Comune di Palermo",
+    "importo": null,
+    "luogo": "PALERMO (PA)",
+    "oggetto": "Arredo urbano – AFFIDAMENTO DI FORNITURA DI PANCHINE, FIORIERE, CESTINI DEIEZIONI CANINE E BARRIERE ANTI TERRORISMO",
+    "prima_vista": "2026-12-22T14:03:05.049528+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891296-2026": {
+    "cig": null,
+    "ente": "Città metropolitana di Roma Capitale",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di smaltimento dei rifiuti solidi urbani – PA VSF27/26/SUA- Comune di Frascati (RM) – Affidamento del servizio di conferimento della F.O.U. (FRAZIONE ORGANICA UMIDA) CODICE CER 20.01.08 per il periodo di tre anni con opzione di rinnovo per ult",
+    "prima_vista": "2026-12-22T14:03:05.049536+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891297-2026": {
+    "cig": null,
+    "ente": "ASL BI",
+    "importo": null,
+    "luogo": "PONDERANO",
+    "oggetto": "Servizi di movimentazione, magazzinaggio e servizi affini – SERVIZI LOGISTICI VARI A SUPPORTO DELL'ATTIVITA' DELL'ASL BI",
+    "prima_vista": "2026-12-22T14:03:05.049544+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891311-2026": {
+    "cig": null,
+    "ente": "Istituto Poligrafico e Zecca dello Stato S.P.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Pellicola retrattile – Procedura aperta ai sensi dell&#8217;art. 71 del d.lgs. 36/2023 e s.m.i. per l&#8217;affidamento della fornitura di materiali per targhe dei veicoli stradali",
+    "prima_vista": "2026-12-22T14:03:05.049551+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891319-2026": {
+    "cig": null,
+    "ente": "Connect – ingegneria e digitalizzazione S.r.l.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di trasporto terrestre – Servizio di sperimentazione di un modello operativo sostenibile di scambio delle unità di trasporto intermodale tra porti e relativo retroterra portuale nella ZLS – Porto Retroporto di Genova (Progetto Buffer Prototype)",
+    "prima_vista": "2026-12-22T14:03:05.049562+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891332-2026": {
+    "cig": null,
+    "ente": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+    "importo": null,
+    "luogo": "Firenze",
+    "oggetto": "Pacchetti software operativi e base dati – Procedura aperta per l'affidamento della “fornitura in locazione operativa di un sistema di Mobility Indoor” per l’Azienda AOUS",
+    "prima_vista": "2026-12-22T14:03:05.049570+00:00",
+    "scadenza": "2027-02-12",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891436-2026": {
+    "cig": null,
+    "ente": "RAI - Radiotelevisione Italiana S.p.A. - A/TEI/INT",
+    "importo": null,
+    "luogo": "ROMA (RM)",
+    "oggetto": "Manutenzione di software di tecnologia dell'informazione – Servizio di Rinnovo manutenzione e supporto software Dollar Universe",
+    "prima_vista": "2026-12-22T14:03:05.049578+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891451-2026": {
+    "cig": null,
+    "ente": "CENTRALE DI COMMITTENZA RETE DI STAZIONI APPALTANTI DELLA REGIONE AUTONOMA FRIULI VENEZIA GIULIA - COMUNE DI MUGGIA",
+    "importo": null,
+    "luogo": "MUGGIA",
+    "oggetto": "Lavori di costruzione di gallerie stradali – APPALTO INTEGRATO PER LA REALIZZAZIONE DELLE OPERE DI COLLEGAMENTO VIARIO TRA LA COSTA E IL CENTRO DI MUGGIA",
+    "prima_vista": "2026-12-22T14:03:05.049625+00:00",
+    "scadenza": "2027-02-23",
+    "scartata": "fuori regione"
+  },
+  "T891490-2026": {
+    "cig": null,
+    "ente": "COMUNE DI SORSO",
+    "importo": null,
+    "luogo": "Sorso",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – Gara plastica",
+    "prima_vista": "2026-12-22T14:03:05.049632+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891524-2026": {
+    "cig": null,
+    "ente": "AMIU Puglia - U.O. Bari",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Autogru e camion ribaltabili – PROCEDURA DI GARA APERTA AI SENSI DEGLI ARTICOLI 59 E 71 DEL D.LGS N.36/2023 DA REALIZZARSI MEDIANTE PIATTAFORMA TELEMATICA, PER LA CONCLUSIONE DI ACCORDI QUADRI CON PI&#217; OPERATORI ECONOMICI PER LA FORNITURA ATTREZZATURE E MANUFATTI DESTINATE ALL&#8217;IMPIANTO DI COMPOSTAGGIO DELLA U.O. BARI.",
+    "prima_vista": "2026-12-22T14:03:05.049641+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891544-2026": {
+    "cig": null,
+    "ente": "Università degli Studi di Foggia",
+    "importo": null,
+    "luogo": "Foggia",
+    "oggetto": "Macchinari per la produzione e l'uso di energia meccanica – Gara Orti In Filiera",
+    "prima_vista": "2026-12-22T14:03:05.049648+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891589-2026": {
+    "cig": null,
+    "ente": "PROVINCIA AUTONOMA DI TRENTO",
+    "importo": null,
+    "luogo": "TRENTO",
+    "oggetto": "Vari servizi di ingegneria – “PROGETTO DI FATTIBILITA' TECNICO - ECONOMICA con prime indicazioni per la stesura del piano di sicurezza e coordinamento E PROGETTO ESECUTIVO comprensivo di piano di sicurezza e coordinamento e aggiornamento ANALISI DEL RISCHIO IN GALLERIA, soggetto al CAM STRADE (D.M. 5 agosto 2024, G.U. n. 197 del 23 agosto 2024) nonché al CAM ILLUMINAZIONE PUBBLICA (DM 27 settembre",
+    "prima_vista": "2026-12-22T14:03:05.049656+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891629-2026": {
+    "cig": null,
+    "ente": "A.O. CARDARELLI",
+    "importo": null,
+    "luogo": "Napoli",
+    "oggetto": "Servizi di istruzione prescolastica – Asilo Nido",
+    "prima_vista": "2026-12-22T14:03:05.049663+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891636-2026": {
+    "cig": null,
+    "ente": "AMC RETI GAS S.R.L.",
+    "importo": null,
+    "luogo": "CASALE MONFERRATO (AL)",
+    "oggetto": "Rubinetti, valvole e articoli simili – APPALTO MISTO DI PROGETTAZIONE ESECUTIVA, FORNITURA E POSA IN OPERA PER IL RIFACIMENTO DELLA CABINA DI PRIMO SALTO REMI 34296501 CASALE MONFERRATO, VIA CADUTI SUL LAVORO",
+    "prima_vista": "2026-12-22T14:03:05.049697+00:00",
+    "scadenza": "2027-01-12",
+    "scartata": "fuori regione"
+  },
+  "T891671-2026": {
+    "cig": null,
+    "ente": "Pavia Acque S.C.A R.L.",
+    "importo": null,
+    "luogo": "Pavia",
+    "oggetto": "Servizi di lettura contatori – SERVIZIO DI RILEVAMENTO DI FOTOLETTURE E DI LETTURE WALK BY/DRIVE BY DI CONTATORI DI ACQUA POTABILE DEGLI UTENTI DI PAVIA ACQUE S.C.A R.L.",
+    "prima_vista": "2026-12-22T14:03:05.049706+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891722-2026": {
+    "cig": null,
+    "ente": "C.U.C. c/o Unione dei Comuni Montedoro",
+    "importo": null,
+    "luogo": "Faggiano",
+    "oggetto": "Servizi di raccolta di rifiuti – SERVIZIO INTEGRATO DI IGIENE URBANA (SPAZZAMENTO, RACCOLTA, TRASPORTO DEI RIFIUTI SOLIDI URBANI, ETC.) NEL COMUNE DI LEPORANO (TA).",
+    "prima_vista": "2026-12-22T14:03:05.049714+00:00",
+    "scadenza": "2027-02-05",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891738-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI GROSSETO - Viabilità Trasporti Patrimonio Edilizia",
+    "importo": null,
+    "luogo": "Grosseto",
+    "oggetto": "Servizi tecnici – ACCORDO QUADRO INERENTE IL SERVIZIO DI VALUTAZIONE DELLA SICUREZZA ED IL MONITORAGGIO DEI PONTI ESISTENTI DELLA RETE STRADALE AI SENSI DELLE VIGENTI LINEE GUIDA MINISTERIALI – LIVELLO DA 0 A 5",
+    "prima_vista": "2026-12-22T14:03:05.049722+00:00",
+    "scadenza": "2027-01-07",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891747-2026": {
+    "cig": null,
+    "ente": "Provincia Autonoma di Trento",
+    "importo": null,
+    "luogo": "Trento",
+    "oggetto": "Lavori di difesa dalle piene – AT5222 INTERVENTI PER LA MITIGAZIONE DELLA PERICOLOSITÀ IDRAULICA DEL FIUME ADIGE IN LOCALITÀ VALDIRIVA A ROVERETO (P.N. 332-370-376)",
+    "prima_vista": "2026-12-22T14:03:05.049751+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T891751-2026": {
+    "cig": null,
+    "ente": "ENTE PARCO NAZIONALE GRAN PARADISO",
+    "importo": null,
+    "luogo": "TORINO",
+    "oggetto": "Biciclette – PROCEDURA APERTA, SOPRA SOGLIA COMUNITARIA, PER L’AFFIDAMENTO IN APPALTO DELL’INSTALLAZIONE DI NUOVE STAZIONI DI BICICLETTE (CICLOPOSTEGGI) NEI COMUNI DEL PARCO, IN FAVORE DELL’ENTE “PARCO NAZIONALE GRAN PARADISO” DA ESPLETARSI TRAMITE “ACEA PINEROLESE INDUSTRIALE S.P.A.”",
+    "prima_vista": "2026-12-22T14:03:05.049759+00:00",
+    "scadenza": "2027-01-26",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891777-2026": {
+    "cig": null,
+    "ente": "Autostrade per l'Italia S.p.A.",
+    "importo": null,
+    "luogo": "roma",
+    "oggetto": "Programmazione di software e servizi di consulenza – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELL’UPGRADE DI APPLICATIVI IN AMBITO FIELD SERVICES DA PIATTAFORMA SALESFORCE A PIATTAFORMA GEOCALL-NEXTGEN",
+    "prima_vista": "2026-12-22T14:03:05.049767+00:00",
+    "scadenza": "2027-02-10",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891802-2026": {
+    "cig": null,
+    "ente": "RETE FERROVIARIA ITALIANA SPA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di riparazione e manutenzione – 500111850_2026 per l'affidamento del servizio di manutenzione full service delle apparecchiature in dotazione presso le UST della Direzione Sanità",
+    "prima_vista": "2026-12-22T14:03:05.049774+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891812-2026": {
+    "cig": null,
+    "ente": "Terna S.p.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Pacchetti software per reti, Internet e intranet – Fornitura, assemblaggio e collaudo di Simulatori Tempo Reale (RTS)",
+    "prima_vista": "2026-12-22T14:03:05.049782+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891841-2026": {
+    "cig": null,
+    "ente": "Fondazione Enpam - 80015110580",
+    "importo": null,
+    "luogo": "ROMA (RM)",
+    "oggetto": "Servizi di pulizia – Procedura aperta per l'affidamento del servizio di pulizia, igiene ambientale e raccolta differenziata dei rifiuti presso gli immobili adibiti a sede e archivio della Fondazione",
+    "prima_vista": "2026-12-22T14:03:05.049789+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891865-2026": {
+    "cig": null,
+    "ente": "A.O. ORDINE MAURIZIANO DI TORINO",
+    "importo": null,
+    "luogo": "TORINO",
+    "oggetto": "Apparecchiature mediche – PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D. LGS. 36/2023 PER L’AFFIDAMENTO DELLA FORNITURA DI BRONCOSCOPI MONOUSO E MONITOR PER LA VISUALIZZAZIONE DELLE IMMAGINI OCCORRENTI ALLA S.C. ANESTESIA E RIANIMAZIONE CARDIOVASCOLARE, S.C. ANESTESIA E RIANIMAZIONE GENERALE E ALLA S.C. PNEUMOLOGIA DELL’A.O. ORDINE MAURIZIANO DI TORINO PER 24 MESI",
+    "prima_vista": "2026-12-22T14:03:05.049797+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891910-2026": {
+    "cig": null,
+    "ente": "Comune di Venezia",
+    "importo": null,
+    "luogo": "Venezia",
+    "oggetto": "Servizi di assistenza sociale – GARA N. 76/2026: gara europea a procedura aperta per l’appalto per l’esecuzione di azioni e interventi a beneficio di soggetti connotati da fragilità socioeconomica volti a contrastare forme di esclusione e grave isolamento sociale, barbonismo domestico e disturbo da accumulo. Progetto denominato “Diamoci una mano”. CUP F79I24001440007",
+    "prima_vista": "2026-12-22T14:03:05.049806+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891920-2026": {
+    "cig": null,
+    "ente": "Comando Generale dell'Arma dei Carabinieri - Direzione Approvvigionamenti - Servizio Appalti",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Macchine e apparecchi di prova e misurazione – Fornitura di apparati di microanalisi per le esigenze dei Reparti Investigazioni Scientifiche dell’Arma dei Carabinieri",
+    "prima_vista": "2026-12-22T14:03:05.049814+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891940-2026": {
+    "cig": null,
+    "ente": "Società Per l'Ecologia e l'Ambiente Spa",
+    "importo": null,
+    "luogo": "Sondrio",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI RICEZIONE, TRATTAMENTO FINALIZZATO AL RECUPERO E/O SMALTIMENTO DI RIFIUTI CLASSIFICATI CON C.E.R. 19.12.12 PRODOTTI DALL’ATTIVITÀ R12 – R13 – D13 – D14 PRESSO NS. IMPIANTO SITO IN LOCALITÀ RAVIONE DEL COMUNE DI CEDRASCO (SO). PERIODO 01.04.2025 – 31.03.2026",
+    "prima_vista": "2026-12-22T14:03:05.049822+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T891984-2026": {
+    "cig": null,
+    "ente": "ESTAR - Ente di Supporto Tecnico Amministrativo Regionale",
+    "importo": null,
+    "luogo": "Firenze",
+    "oggetto": "Presidi ed apparecchi per radioterapia – FRAZ dose 2026",
+    "prima_vista": "2026-12-22T14:03:05.049829+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892032-2026": {
+    "cig": null,
+    "ente": "COMUNE SAN GIOVANNI LUPATOTO",
+    "importo": null,
+    "luogo": "SAN GIOVANNI LUPATOTO",
+    "oggetto": "Servizi di gestione di impianti sportivi – AFFIDAMENTO A MEZZO DI FINANZA DI PROGETTO AD INIZIATIVA DI PARTE PRIVATA DELLA GESTIONE DEL CENTRO NATATORIO DI VIALE OLIMPIA NEL COMUNE DI SAN GIOVANNI LUPATOTO PER LA DURATA DI 27 ANNI E DELLE OPERE DI RIQUALIFICAZIONE DELLE VASCHE ESTERNE",
+    "prima_vista": "2026-12-22T14:03:05.049837+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892048-2026": {
+    "cig": null,
+    "ente": "Provincia di Varese",
+    "importo": null,
+    "luogo": "Varese",
+    "oggetto": "Autogru e camion ribaltabili – Fornitura di un autocarro cabinato nuovo allestito con attrezzatura scarrabile, gru idraulica completa di polipo idraulico, per la colonna mobile della Provincia di Varese",
+    "prima_vista": "2026-12-22T14:03:05.049845+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892094-2026": {
+    "cig": null,
+    "ente": "AEMME Linea Ambiente S.r.l.",
+    "importo": null,
+    "luogo": "Legnano",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – Servizio di trasporto e smaltimento/recupero di rifiuti pericolosi e non pericolosi provenienti dalle piattaforme ecologiche e centri di raccolta dei comuni gestiti da AEMME linea ambiente srl e/o da territorio, suddiviso in n. 4 lotti - Lotto 4 Bacino Gaggiano",
+    "prima_vista": "2026-12-22T14:03:05.158759+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892138-2026": {
+    "cig": null,
+    "ente": "Società Per l'Ecologia e l'Ambiente Spa",
+    "importo": null,
+    "luogo": "Sondrio",
+    "oggetto": "Presse – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DELLA LA FORNITURA, INSTALLAZIONE E COLLAUDO DI UNA PRESSA AUTOMATICA ORIZZONTALE",
+    "prima_vista": "2026-12-22T14:03:05.158786+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892172-2026": {
+    "cig": null,
+    "ente": "UNIONE DEI COMUNI BASSA REGGIANA",
+    "importo": null,
+    "luogo": "Guastalla",
+    "oggetto": "Servizi di progettazione architettonica – NUOVA GARA SERVIZI ATTINENTI ALL'ARCHITETTURA E ALL'INGEGNERIA INERENTI I LAVORI DI ADEGUAMENTO SISMICO, RIQUALIFICAZIONE MENSA SCOLASTICA E SERVIZI IGIENICI ED EFFICIENTA-MENTO ENERGETICO PRESSO SCUO",
+    "prima_vista": "2026-12-22T14:03:05.158800+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892194-2026": {
+    "cig": null,
+    "ente": "Comune di Trinitapoli",
+    "importo": null,
+    "luogo": "Trinitapoli",
+    "oggetto": "Arredo per scuole d'infanzia – Fornitura di arredi presso 5 asili nido nei Comuni Trinitapoli, Margherita di Savoia e San Ferdinando di Puglia. CUP: F74D25002700007",
+    "prima_vista": "2026-12-22T14:03:05.158809+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892199-2026": {
+    "cig": null,
+    "ente": "AEMME Linea Ambiente S.r.l.",
+    "importo": null,
+    "luogo": "Legnano",
+    "oggetto": "Servizi vari – SERVIZIO DI NOLEGGIO A FREDDO DI AUTOVEICOLI ALLESTITI PER L’ESPLETAMENTO DEI SEVIZI DI IGIENE URBANA SUL TERRITORIO DEI COMUNI DI PIEVE EMANUELE (MI) E LOCATE DI TRIULZI (MI) - LOTTO 6 – NOLEGGIO DI: n. 1 Autospazzatrice da 6 m³.",
+    "prima_vista": "2026-12-22T14:03:05.158817+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892216-2026": {
+    "cig": null,
+    "ente": "ASST DELLA FRANCIACORTA",
+    "importo": null,
+    "luogo": "CHIARI",
+    "oggetto": "Sistemi diagnostici – Procedura aperta multilotto per l’affidamento della fornitura in service di sistemi diagnostici completi per l’esecuzione di test di autoimmunità da espletarsi in forma aggregata tra l’ASST della Franciacorta e l’ASST di Bergamo Est",
+    "prima_vista": "2026-12-22T14:03:05.158825+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892221-2026": {
+    "cig": null,
+    "ente": "UNIONE DELLE TERRE D'ARGINE",
+    "importo": null,
+    "luogo": "Carpi",
+    "oggetto": "Servizi di assistenza sociale senza alloggio – PROCEDURA APERTA SERVIZIO GESTIONE CENTRO SOCIO OCCUPAZIONALE E CENTRO SOCIO RICREATIVO",
+    "prima_vista": "2026-12-22T14:03:05.158833+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892261-2026": {
+    "cig": null,
+    "ente": "Commissario di Governo per il contrasto del dissesto idrogeologico nella Regione Siciliana",
+    "importo": null,
+    "luogo": "Palermo",
+    "oggetto": "Servizi di ingegneria – SERVIZI - PSPA_84 PALERMO-MONTE GALLO - Affidamento di servizi di ingegneria e architettura correlati alla Relaz. Archeologica,alla Relaz. Geologica,al PFTE,al CSP,alla PE,alla DL, alla DO, alla DO Geologo, all’Ispettore di cantiere, al CSE relativi agli “Interventi di consolidamento e messa in sicurezza del costone roccioso di Monte Gallo sovrastante l’area urbana di Monde",
+    "prima_vista": "2026-12-22T14:03:05.158842+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892274-2026": {
+    "cig": null,
+    "ente": "COMUNE DI PADOVA",
+    "importo": null,
+    "luogo": "PADOVA",
+    "oggetto": "Erogazione di gas e servizi connessi – AFFIDAMENTO IN CONCESSIONE DEL SERVIZIO DI DISTRIBUZIONE DEL GAS NATURALE NELL’AMBITO TERRITORIALE MINIMO DI PADOVA 1 – CITTA’ DI PADOVA E NORD",
+    "prima_vista": "2026-12-22T14:03:05.158850+00:00",
+    "scadenza": "2027-06-30",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892279-2026": {
+    "cig": null,
+    "ente": "UNIONE DEI COMUNI VALDICHIANA SENESE - Area Amministrativa",
+    "importo": null,
+    "luogo": "Sarteano",
+    "oggetto": "Autobus e pullman – 56.26 Fornitura di 5 Scuolabus per alunni delle scuole Infanzia, Primaria e Secondaria di primo grado dei Comuni di Sarteano, Cetona e San Casciano dei Bagni – Progetto Mobilità sostenibile per gli alunni dell’area montana dell’IC Cetona",
+    "prima_vista": "2026-12-22T14:03:05.158858+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892281-2026": {
+    "cig": null,
+    "ente": "Regione Marche",
+    "importo": null,
+    "luogo": "Ancona (AN)",
+    "oggetto": "Servizi di trasporto pubblico terrestre – Affidamento del servizio di trasporto pubblico locale automobilistico nella Regione Marche",
+    "prima_vista": "2026-12-22T14:03:05.158865+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892285-2026": {
+    "cig": null,
+    "ente": "A.O.U. Policlinico BARI",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Servizi amministrativi in campo sanitario – Procedura aperta telematica (piattaforma EMPULIA) ai sensi dell’art. 71 del D.lgs. n. 36/2023 per l’affidamento del servizio di SUPPORTO ALLE ATTIVITA’ DEL RUP dell’Area Gestione del Patrimonio dell’A",
+    "prima_vista": "2026-12-22T14:03:05.158873+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892297-2026": {
+    "cig": null,
+    "ente": "Autorità di Sistema Portuale del Mare Adriatico Meridionale",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Servizi pubblici – Avviso pubblico",
+    "prima_vista": "2026-12-22T14:03:05.158880+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892377-2026": {
+    "cig": null,
+    "ente": "Università degli Studi di Foggia",
+    "importo": null,
+    "luogo": "Foggia",
+    "oggetto": "Macchinari per la produzione e l'uso di energia meccanica – Senza Titolo",
+    "prima_vista": "2026-12-22T14:03:05.158888+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892384-2026": {
+    "cig": null,
+    "ente": "SOCIETÀ CANAVESANA SERVIZI S.P.A.",
+    "importo": null,
+    "luogo": "IVREA (TO)",
+    "oggetto": "Servizi di operatore telefonico – PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA TELEFONICA E AFFIANCAMENTO AL CALL CENTER AZIENDALE",
+    "prima_vista": "2026-12-22T14:03:05.158895+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892390-2026": {
+    "cig": null,
+    "ente": "S.A.Q. LAMEZIA MULTISERVIZI S.P.A.",
+    "importo": null,
+    "luogo": "Lamezia Terme",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – Gara europea multilotto a procedura telematica aperta art. 71 del D.Lgs 36/2023 per la stipula di un ACCORDO QUADRO TRIENNALE CON DUE DIFFERENTI OPERATORI PER OGNI SINGOLO LOTTO, PER L&#8217;AFFIDAMENTO DEL SERVIZIO DI &#8220;TRATTAMENTO, VALORIZZAZIONE E SMALTIMENTO DEI MATERIALI PRODOTTI DALLA RACCOLTA DIFFERENZIATA DEI RIFIUTI URBANI DEL TERRITORIO SERVIT",
+    "prima_vista": "2026-12-22T14:03:05.158905+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892479-2026": {
+    "cig": null,
+    "ente": "ETRA SPA Società Benefit",
+    "importo": null,
+    "luogo": "Bassano del Grappa",
+    "oggetto": "Servizi di trasporto di rifiuti – Appalto n. 138/2026 - 3 lotti",
+    "prima_vista": "2026-12-22T14:03:05.158913+00:00",
+    "scadenza": "2027-02-12",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892500-2026": {
+    "cig": null,
+    "ente": "MM S.p.A.",
+    "importo": null,
+    "luogo": "Milano",
+    "oggetto": "Servizi di manutenzione di ascensori – GARA 81/2026/ACQ - PROCEDURA APERTA PER L'AFFIDAMENTO DEL SERVIZIO DI MANUTENZIONE PREVENTIVA E CORRETTIVA, A CANONE E SU CHIAMATA, E PER L’ESECUZIONE DEI LAVORI CONNESSI AGLI IMPIANTI ELEVATORI, SERVOSCALA, SCALE MOBILI ED AFFINI INSTALLATI PRESSO GLI EDIFICI SCOLASTICI DI PROPRIETÀ DEL COMUNE DI MILANO SUDDIVISO IN DUE LOTTI CUMULABILI",
+    "prima_vista": "2026-12-22T14:03:05.158922+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892509-2026": {
+    "cig": null,
+    "ente": "COMUNE DI CHIVASSO",
+    "importo": null,
+    "luogo": "CHIVASSO (TO)",
+    "oggetto": "Servizi speciali di trasporto passeggeri su strada – SERVIZIO DI TRASPORTO SCOLASTICO COMUNE DI CHIVASSO PERIODO: A.S. 2026/2027 a far data dal 15/03/2027 A.S. 2027/2028 - 2028/2029 -2029/2030 (CON OPZIONE DI PROROGA per ulteriori due anni scolastici)",
+    "prima_vista": "2026-12-22T14:03:05.158931+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892538-2026": {
+    "cig": null,
+    "ente": "Comune di Genova",
+    "importo": null,
+    "luogo": "GENOVA (GE)",
+    "oggetto": "Servizi topografici – Affidamento del servizio di rilievi dei manufatti sprovvisti di documentazione progettuale e restituzione in BIM dei viadotti censiti. PN METRO PLUS E CITTA' MEDIE SUD 2021/2027 SCHEDA PROGETTO GE1.1.2.1.I Genova Gestione Ponti",
+    "prima_vista": "2026-12-22T14:03:05.158940+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892539-2026": {
+    "cig": null,
+    "ente": "AZIENDA DI SERVIZI ALLA PERSONA DEL DISTRETTO DI PARMA",
+    "importo": null,
+    "luogo": "Parma",
+    "oggetto": "Servizi di lavanderia e di lavaggio a secco – GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DEL SERVIZIO DI LAVAGGIO E NOLEGGIO BIANCHERIA PIANA",
+    "prima_vista": "2026-12-22T14:03:05.158948+00:00",
+    "scadenza": "2027-02-04",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892547-2026": {
+    "cig": null,
+    "ente": "COMUNE DI CATTOLICA",
+    "importo": null,
+    "luogo": "Cattolica",
+    "oggetto": "Lavori di costruzione di centrali termiche – Project Financing impianti di pubblica illuminazione e termici",
+    "prima_vista": "2026-12-22T14:03:05.158995+00:00",
+    "scadenza": "2027-01-18",
+    "scartata": "fuori regione"
+  },
+  "T892560-2026": {
+    "cig": null,
+    "ente": "AIMAG S.P.A",
+    "importo": null,
+    "luogo": "MIRANDOLA",
+    "oggetto": "Servizi di raccolta di rifiuti – PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI RACCOLTA PORTA A PORTA DELLA FRAZIONE DI RIFIUTO SOLIDO URBANO CORRISPONDENTE AD IMBALLAGGI DI VETRO (E.E.R. 15 01 07) DA ESEGUIRSI NEL TERRITORIO DEI COMUNI IN CUI AIMAG S.p.A. SVOLGE IL SERVIZIO PUBBLICO DI GESTIONE DEI RIFIUTI URBANI.",
+    "prima_vista": "2026-12-22T14:03:05.159005+00:00",
+    "scadenza": "2027-01-26",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892596-2026": {
+    "cig": null,
+    "ente": "Consorzio Intercomunale dei Servizi Socio Assistenziali - CIRIE'",
+    "importo": null,
+    "luogo": "Ciriè",
+    "oggetto": "Servizi di assistenza sociale – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DELL&#8217;ART. 71 DEL D. LGS. 36/2023 PER L&#8217;APPALTO DEL SERVIZIO DI ASSISTENZA DOMICILIARE PRESSO LE SEDI TERRITORIALI DEL CONSORZIO INTERCOMUNALE DEI SERVIZI SOCIO ASSISTENZIALI DI LANZO TORINESE VAUDA CANAVESE CIRIE&#8217; BORGARO. PERIODO: 01.01.2027 &#8211; 31.12.2029",
+    "prima_vista": "2026-12-22T14:03:05.159013+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892641-2026": {
+    "cig": null,
+    "ente": "Provincia di Monza e della Brianza",
+    "importo": null,
+    "luogo": "Monza",
+    "oggetto": "Servizi di gestione di impianti sportivi – PROCEDURA APERTA AVENTE AD OGGETTO LA GESTIONE IN CONCESSIONE, PER LA DURATA DI ANNI 15, DEL CENTRO SPORTIVO COMUNALE “STEFANO BORGONOVO”, DEDICATO ALLA PRATICA DEL CALCIO, SITO VIA CADUTI DI SUPERGA N. 11 A GIUSSANO (MB), ESPLETATA TRAMITE PIATTAFORMA TELEMATICA \"ACQUISTI TELEMATICI\" DI DIGITALPA S.R.L., CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PIU’ V",
+    "prima_vista": "2026-12-22T14:03:05.159047+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori regione"
+  },
+  "T892664-2026": {
+    "cig": null,
+    "ente": "AZIENDA REGIONALE DELLA SALUTE REGIONE SARDEGNA",
+    "importo": null,
+    "luogo": "Selargius",
+    "oggetto": "Materiale di consumo odontoiatrico – DISPOSITIVI MEDICI PER AMBULATORI ODONTOIATRICI CND Q01",
+    "prima_vista": "2026-12-22T14:03:05.159056+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892671-2026": {
+    "cig": null,
+    "ente": "Stretto di Messina",
+    "importo": null,
+    "luogo": "ROMA (RM)",
+    "oggetto": "Pacchetti software e sistemi di informazione – Fornitura delle subscription e dei servizi cloud SAP S/4HANA Cloud, Private Edition, nonché dei servizi infrastrutturali e tecnici gestiti connessi",
+    "prima_vista": "2026-12-22T14:03:05.159064+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892687-2026": {
+    "cig": null,
+    "ente": "RETE FERROVIARIA ITALIANA SPA",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Attrezzature ferroviarie – DAC.0381.2026_Fornitura di MATERIALI SCC/SCMT TIPO PROGRESS RAIL",
+    "prima_vista": "2026-12-22T14:03:05.159071+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892706-2026": {
+    "cig": null,
+    "ente": "AEMME Linea Ambiente S.r.l.",
+    "importo": null,
+    "luogo": "Legnano",
+    "oggetto": "Servizi vari – SERVIZIO DI NOLEGGIO A FREDDO DI AUTOVEICOLI ALLESTITI PER L’ESPLETAMENTO DEI SEVIZI DI IGIENE URBANA SUL TERRITORIO DEI COMUNI DI PIEVE EMANUELE (MI) E LOCATE DI TRIULZI (MI) - LOTTO 5 – NOLEGGIO DI: n. 1 Autospazzatrice ad azione idrostatica da 4/5 m³.",
+    "prima_vista": "2026-12-22T14:03:05.159079+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892717-2026": {
+    "cig": null,
+    "ente": "COMUNE DI RAVENNA",
+    "importo": null,
+    "luogo": "Ravenna (RA)",
+    "oggetto": "Riparazione, manutenzione e servizi affini connessi alle strade ed altre attrezzature – APPALTO DI GLOBAL SERVICE MANUTENTIVO DEL PATRIMONIO STRADALE DEL COMUNE DI RAVENNA. RINNOVO fino al 30.06.2029 del contratto di appalto del servizio di Global Service Manutentivo stipulato il giorno 01.02.2024 - Codice CIG: 9573557D26",
+    "prima_vista": "2026-12-22T14:03:05.159088+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892791-2026": {
+    "cig": null,
+    "ente": "AZIENDA USL DELLA ROMAGNA",
+    "importo": null,
+    "luogo": "Ravenna",
+    "oggetto": "Servizi di concessione di credito – Servizio finanziario mutuo",
+    "prima_vista": "2026-12-22T14:03:05.159094+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892795-2026": {
+    "cig": null,
+    "ente": "Autoservizi Cerella S.r.l.",
+    "importo": null,
+    "luogo": "VASTO",
+    "oggetto": "Autobus e pullman – Bando di gara Europea mediante procedura aperta per la fornitura dei nuovi autobus a metano per Autoservizi Cerella S.r.l",
+    "prima_vista": "2026-12-22T14:03:05.159102+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892796-2026": {
+    "cig": null,
+    "ente": "Cassa depositi e prestiti S.p.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di analisi o consulenza tecnica – PROCEDURA DI GARA APERTA - ART. 71 D. LGS. N. 36/2023 SERVIZI DI CONSULENZA TECNICA IN AMBITO DI TUTELA AMBIENTALE, SALUTE E SICUREZZA NEI LUOGHI DI LAVORO, GESTIONE DELL’ENERGIA E SISTEMI DI GESTIONE",
+    "prima_vista": "2026-12-22T14:03:05.159109+00:00",
+    "scadenza": "2027-02-11",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892816-2026": {
+    "cig": null,
+    "ente": "CONSIP SPA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Server – Tecnologie Server e Infrastrutture di supporto (ID 3029)",
+    "prima_vista": "2026-12-22T14:03:05.159116+00:00",
+    "scadenza": "2027-02-19",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892822-2026": {
+    "cig": null,
+    "ente": "S.A.Q. LAMEZIA MULTISERVIZI S.P.A.",
+    "importo": null,
+    "luogo": "Lamezia Terme",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – Gara europea multilotto a procedura telematica aperta art. 71 del D.Lgs 36/2023 per la stipula di un ACCORDO QUADRO TRIENNALE CON DUE DIFFERENTI OPERATORI PER OGNI SINGOLO LOTTO, PER L&#8217;AFFIDAMENTO DEL SERVIZIO DI &#8220;TRATTAMENTO, VALORIZZAZIONE E SMALTIMENTO DEI MATERIALI PRODOTTI DALLA RACCOLTA DIFFERENZIATA DEI RIFIUTI URBANI DEL TERRITORIO SERVIT",
+    "prima_vista": "2026-12-22T14:03:05.159124+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892840-2026": {
+    "cig": null,
+    "ente": "Cineca Consorzio Interuniversitario",
+    "importo": null,
+    "luogo": "Casalecchio di Reno",
+    "oggetto": "Apparecchiature informatiche e forniture – FORNITURA ESPANSIONE DATA PLATFORM VAST E RELATIVI SERVIZI CONNESSI",
+    "prima_vista": "2026-12-22T14:03:05.159131+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892850-2026": {
+    "cig": null,
+    "ente": "Ferservizi S.p.A. in nome e per conto di FsTechnology S.p.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Apparecchiature informatiche e forniture – Fornitura di apparati tecnologici per le infrastrutture distribuite nelle Stazioni Ferroviarie di RFI.",
+    "prima_vista": "2026-12-22T14:03:05.159139+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892855-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI CASERTA",
+    "importo": null,
+    "luogo": "CASERTA (CE)",
+    "oggetto": "Arredo per scuole d'infanzia – GARA_N1379 \"Fornitura di arredi per asilo nido e scuola dell'infanzia in Via Della Pietra\" COMUNE DI GRAZZANISE",
+    "prima_vista": "2026-12-22T14:03:05.159146+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892871-2026": {
+    "cig": null,
+    "ente": "Ve.La S.p.A.",
+    "importo": null,
+    "luogo": "VENEZIA (VE)",
+    "oggetto": "Servizi di stampa e affini – Affidamento dei servizi di stampa e tipografici, nelle forme dell'accordo quadro così come definito dall'art. 59 del DLgs. 36/2023, con un unico operatore economico, per la durata di 48 mesi",
+    "prima_vista": "2026-12-22T14:03:05.159155+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892965-2026": {
+    "cig": null,
+    "ente": "Valoridicarta S.P.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di riparazione e manutenzione – Procedura di affidamento di un contratto di manutenzione e calibrazione della strumentazione di misura e controllo prodotta da GIESECKE + DIEVRIENT GMBH",
+    "prima_vista": "2026-12-22T14:03:05.159162+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892982-2026": {
+    "cig": null,
+    "ente": "Regione Autonoma della Sardegna - Direzione Generale della Centrale Regionale di Committenza",
+    "importo": null,
+    "luogo": "Viale Trento 69 - Cagliari (CA)",
+    "oggetto": "Veicoli a motore – Consultazione preliminare di mercato finalizzata all'indizione di una procedura aperta, suddivisa in sei lotti, per l’affidamento, mediante accordo quadro della durata di quattro anni ex art. 59 d.lgs. 36/2023, della fornitura di automezzi di varia tipologia volta al rinnovo del parco automezzi del Corpo Forestale e di Vigilanza Ambientale (CFVA) della Regione Autonoma della Sar",
+    "prima_vista": "2026-12-22T14:03:05.159170+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892993-2026": {
+    "cig": null,
+    "ente": "UNIVERSITA' DEGLI STUDI DI MILANO - BICOCCA - Area Edilizia, Gestione Strutture e Servizi",
+    "importo": null,
+    "luogo": "Milano",
+    "oggetto": "Supervisione di progetti e documentazione – Servizio di verifica, ex art. 42 del d.lgs. 36/2023, dei progetti esecutivi relativi agli interventi di manutenzione straordinaria ed efficientamento energetico degli edifici U01 \"Atlas\", U02 \"Quantum\", U03 \"Bios\" e U04 \"Tellus\" siti in Milano, Piazza della Scienza",
+    "prima_vista": "2026-12-22T14:03:05.159179+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892997-2026": {
+    "cig": null,
+    "ente": "ASL Roma 1",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Dispositivi e prodotti medici vari – PROCEDURA APERTA FINALIZZATA ALL’AFFIDAMENTO TRIENNALE DELLA FORNITURA DI RETI CHIRURGICHE",
+    "prima_vista": "2026-12-22T14:03:05.159187+00:00",
+    "scadenza": "2027-02-04",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T892998-2026": {
+    "cig": null,
+    "ente": "Città metropolitana di Roma Capitale",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di smaltimento dei rifiuti solidi urbani – PA VSF28/26/SUA- Comune di Frascati (RM) – Affidamento del servizio di trattamento e recupero dei rifiuti urbani non differenziati EER 20.03.01 \"SECCO RESIDUO\" per il periodo di tre anni con opzione d",
+    "prima_vista": "2026-12-22T14:03:05.159195+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893023-2026": {
+    "cig": null,
+    "ente": "InfoCamere ScpA",
+    "importo": null,
+    "luogo": "ROMA (RM)",
+    "oggetto": "Servizi connessi al software – GE2618 - Rinnovo sottoscrizioni EnterpriseDB",
+    "prima_vista": "2026-12-22T14:03:05.159201+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893028-2026": {
+    "cig": null,
+    "ente": "Conerobus S.p.A.",
+    "importo": null,
+    "luogo": "ANCONA",
+    "oggetto": "Autobus pubblici – PROCEDURA APERTA PER L’AGGIUDICAZIONE DI ACCORDI QUADRO PER LA FORNITURA COMPLESSIVA DI N. 5 AUTOBUS DI LUNGHEZZA DA 11,01 MT. A 12,30 MT. INTERURBANI_GASOLIO. CUP B79J20002820008 - B79J20002990008",
+    "prima_vista": "2026-12-22T14:03:05.159209+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893029-2026": {
+    "cig": null,
+    "ente": "Trenitalia Spa",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Attrezzature varie – FPO scaffalature metalicche + 2 MAV con service manutentivo IMC Torino Smto",
+    "prima_vista": "2026-12-22T14:03:05.159217+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893060-2026": {
+    "cig": null,
+    "ente": "ATS DELLA CITTA METROPOLITANA DI MILANO",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi di trasporto colli – PROCEDURA APERTA, AI SENSI DELL’ART. 71 DEL D. LGS. 36/2023, IN UNIONE D’ACQUISTO TRA L’ATS DELLA CITTÀ METROPOLITANA DI MILANO (CAPOFILA), L’ATS DI PAVIA E L’ATS DELLA VAL PADANA, PER L’AFFIDAMENTO DEL SERVIZIO DI TRASPORTO REFRIGERATO E/O CONGELATO, O A TEMPERATURA AMBIENTE, DI CAMPIONI PRELEVATI NELL’AMBITO DEL CONTROLLO UFFICIALE",
+    "prima_vista": "2026-12-22T14:03:05.159225+00:00",
+    "scadenza": "2027-02-09",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893090-2026": {
+    "cig": null,
+    "ente": "Alto Trevigiano Servizi S.p.a.",
+    "importo": null,
+    "luogo": "Montebelluna",
+    "oggetto": "Lavori di costruzione di acquedotti – LAVORI DI MANUTENZIONE ORDINARIA E REALIZZAZIONE ALLACCIAMENTI CON SERVIZIO DI PRONTO INTERVENTO SULLE RETI DI ACQUEDOTTO E FOGNATURA, SUDDIVISO IN CINQUE LOTTI, CON SERVIZI ACCESSORI DI SOSTITUZIONE CONTATORI E RILIEVO GPS",
+    "prima_vista": "2026-12-22T14:03:05.159258+00:00",
+    "scadenza": "2027-01-29",
+    "scartata": "fuori regione"
+  },
+  "T893091-2026": {
+    "cig": null,
+    "ente": "Kyma Mobilità s.p.a.",
+    "importo": null,
+    "luogo": "via Cesare Battisti 657 74121 TARANTO",
+    "oggetto": "Vestiti – PROCEDURA APERTA N° 19/2026 – ACCORDO QUADRO PER LA FORNITURA BIENNALE DI VESTIARIO UNIFORME AL PERSONALE DI MOVIMENTO E DELLA SOSTA",
+    "prima_vista": "2026-12-22T14:03:05.159266+00:00",
+    "scadenza": "2027-02-09",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893099-2026": {
+    "cig": null,
+    "ente": "COMUNE DI FILIANO",
+    "importo": null,
+    "luogo": "FILIANO",
+    "oggetto": "Servizi speciali di trasporto passeggeri su strada – PROCEDURA APERTA PER L’APPALTO DELL'AFFIDAMENTO DEL SERVIZIO DI TRASPORTO SCOLASTICO SCUOLA DELL’INFANZIA, PRIMARIA E SECONDARIA DI PRIMO GRADO",
+    "prima_vista": "2026-12-22T14:03:05.159274+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893130-2026": {
+    "cig": null,
+    "ente": "Asl Cn1",
+    "importo": null,
+    "luogo": "CUNEO",
+    "oggetto": "Apparecchi per la sterilizzazione, la disinfezione e l'igiene – FORNITURA DI MATERIALE PER STERILIZZAZIONE, PER LE STRUTTURE SANITARIE DELL’ASL CN1, PER UN PERIODO DI 36 MESI",
+    "prima_vista": "2026-12-22T14:03:05.159282+00:00",
+    "scadenza": "2027-02-05",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893135-2026": {
+    "cig": null,
+    "ente": "Comunità Comprensoriale Valle Pusteria - Comunitá Comprensoriale Valle Pusteria",
+    "importo": null,
+    "luogo": "Brunico",
+    "oggetto": "Servizi di raccolta di rifiuti – Raccolta e trasporto dei rifiuti solidi urbani nel circondario di raccolta cittá di Brunico della Comunità Comprensoriale Valle Pusteria dal 01 01 2027 fino al 31 12 2027",
+    "prima_vista": "2026-12-22T14:03:05.159289+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893158-2026": {
+    "cig": null,
+    "ente": "AEMME Linea Ambiente S.r.l.",
+    "importo": null,
+    "luogo": "Legnano",
+    "oggetto": "Servizi vari – SERVIZIO DI NOLEGGIO A FREDDO DI AUTOVEICOLI ALLESTITI PER L’ESPLETAMENTO DEI SEVIZI DI IGIENE URBANA SUL TERRITORIO DEI COMUNI DI PIEVE EMANUELE (MI) E LOCATE DI TRIULZI (MI) - LOTTO 4 – NOLEGGIO DI n. 7 Autocarro 23 q.li con vasca NU a tenuta stagna.",
+    "prima_vista": "2026-12-22T14:03:05.159296+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893200-2026": {
+    "cig": null,
+    "ente": "Comunità Comprensoriale Burgraviato - Comunitá Comprensoriale Burgraviato",
+    "importo": null,
+    "luogo": "Merano Meran",
+    "oggetto": "Servizi di orientamento e consulenza – Gestione di un servizio di consulenza tecnica alle persone con disabilità per una vita auto-noma",
+    "prima_vista": "2026-12-22T14:03:05.159303+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893217-2026": {
+    "cig": null,
+    "ente": "ROCCADASPIDE",
+    "importo": null,
+    "luogo": "Roccadaspide",
+    "oggetto": "Servizi connessi ai rifiuti urbani e domestici – PROCEDURA TELEMATICA APERTA PER L&#8217;AFFIDAMENTO DEL SERVIZIO DI TRASPORTO DEI RIFIUTI URBANI E RECUPERO/TRATTAMENTO DELLE FRAZIONI CONFERITE PRESSO IL CENTRO DI RACCOLTA COMUNALE IN LOCALIT&#192; ECOLI &#8211; DURATA 36 MESI (2027&#8211;2029)",
+    "prima_vista": "2026-12-22T14:03:05.159311+00:00",
+    "scadenza": "2027-01-29",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893233-2026": {
+    "cig": null,
+    "ente": "Società Per l'Ecologia e l'Ambiente Spa",
+    "importo": null,
+    "luogo": "Sondrio",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DEL SERVIZIO DI RICEZIONE, TRATTAMENTO FINALIZZATO AL RECUPERO (CON OPZIONE NON VINCOLANTE DI SERVIZIO DI RITIRO RIFIUTI PRESSO L’IMPIANTO S.EC.AM. SPA DI CEDRASCO) DI RIFIUTI CLASSIFICATI CON C.E.R. 20 02 01 “RIFIUTI BIODEGRADABILI” PRODOTTI DALL’ATTIVITÀ R13. PERIODO 01.04.2025 – 31.03.2026",
+    "prima_vista": "2026-12-22T14:03:05.159319+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893253-2026": {
+    "cig": null,
+    "ente": "A.O.U. CITTA' DELLA SALUTE E DELLA SCIENZA DI TORINO",
+    "importo": null,
+    "luogo": "TORINO",
+    "oggetto": "Sistemi diagnostici – SISTEMA COMPLETO PER DIAGNOSTICA AUTOMATICO PER ESTRAZIONE E PURIFICAZIONE DI ACIDI NUCLEICI E SETUP DI PCR",
+    "prima_vista": "2026-12-22T14:03:05.159326+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893277-2026": {
+    "cig": null,
+    "ente": "ISTITUTO ONCOLOGICO VENETO IRCCS",
+    "importo": null,
+    "luogo": "PADOVA",
+    "oggetto": "Protesi mammarie – FORNITURA PROTESI MAMMARIE IN POLIURETANO",
+    "prima_vista": "2026-12-22T14:03:05.159333+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893281-2026": {
+    "cig": null,
+    "ente": "OSPEDALE CIVILE DI BUSCA AZIENDA PUBBLICA DI SERVIZI ALLA PERSONA",
+    "importo": null,
+    "luogo": "Busca",
+    "oggetto": "Servizi di assistenza sociale con alloggio – PROCEDURA APERTA PER L’AFFIDAMENTO A TERZI DEI SERVIZI TUTELARI, RIFACIMENTO LETTI, IGIENE AMBIENTALE, RISTORAZIONE, MANUTENZIONE ATTREZZATURE E LAVANDERIA PRESSO L’RSA OSPEDALE CIVILE DI BUSCA.",
+    "prima_vista": "2026-12-22T14:03:05.159340+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893310-2026": {
+    "cig": null,
+    "ente": "COMUNE DI VERONA",
+    "importo": null,
+    "luogo": "VERONA",
+    "oggetto": "Mobili – FORNITURA CON POSA IN OPERA DI ARREDI PRESSO IL COMPENDIO DI FORTE SANTA CATERINA IN VIA DEL PESTRINO IN COMUNE DI VERONA",
+    "prima_vista": "2026-12-22T14:03:05.159348+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893314-2026": {
+    "cig": null,
+    "ente": "UMBRA ACQUE S.P.A.",
+    "importo": null,
+    "luogo": "Italia",
+    "oggetto": "Elettricità – Fornitura di energia elettrica anno 2027",
+    "prima_vista": "2026-12-22T14:03:05.159354+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893322-2026": {
+    "cig": null,
+    "ente": "A.L.E.R. Milano",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi di concessione di credito – REP. N. 78_2026 C.F. 01349670156",
+    "prima_vista": "2026-12-22T14:03:05.159360+00:00",
+    "scadenza": "2027-02-12",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893340-2026": {
+    "cig": null,
+    "ente": "Comune di Palermo",
+    "importo": null,
+    "luogo": "PALERMO (PA)",
+    "oggetto": "Servizi di assicurazione di autoveicoli – SERVIZIO DI COPERTURA ASSICURATIVA TRIENNALE R.C.A E A.R.D. PER GLI AUTOMEZZI DI PROPRIETA DEL COMUNE DI PALERMOIN FORZA ALLAUTOPARCO COMUNALE E ALLAUTOPARCO DEL CORPO DI POLIZIA MUNICIPALE",
+    "prima_vista": "2026-12-22T14:03:05.159368+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893383-2026": {
+    "cig": null,
+    "ente": "ASST FATEBENEFRATELLI SACCO",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi ospedalieri – SERVIZI DI ASSISTENZA INFERMIERISTICA IN HOSPICE (LOTTO 1) E DI ASSISTENZA INFERMIERISTICA DI CURE PALLIATIVE DOMICILIARI (LOTTO 2)",
+    "prima_vista": "2026-12-22T14:03:05.159375+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893394-2026": {
+    "cig": null,
+    "ente": "Azienda Sanitaria Provinciale di Messina - Ufficio Provveditorato",
+    "importo": null,
+    "luogo": "MESSINA (ME)",
+    "oggetto": "Servizi medici ospedalieri – Procedura aperta, suddivisa in cinque lotti, per laffidamento del servizio di assistenza medica specialistica per le esigenze dei Presidi Ospedalieri dell'A.S.P. di Messina",
+    "prima_vista": "2026-12-22T14:03:05.159383+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893403-2026": {
+    "cig": null,
+    "ente": "COMANDO TERRITORIALE NORD",
+    "importo": null,
+    "luogo": "PADOVA",
+    "oggetto": "Servizi alberghieri – Accordo quadro di 18 mesi per il servizio di alloggiamento dei militari impiegati nell'operazione \"Strade Sicure\".",
+    "prima_vista": "2026-12-22T14:03:05.159391+00:00",
+    "scadenza": "2027-01-14",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893404-2026": {
+    "cig": null,
+    "ente": "Eco-Center Spa",
+    "importo": null,
+    "luogo": "Bolzano",
+    "oggetto": "Servizi di trasporto di rifiuti – Servizio di trasporto residui da vagliatura e dissabbiamento da impianti eco center a TMV Discarica Ischia Frizzi",
+    "prima_vista": "2026-12-22T14:03:05.159399+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893443-2026": {
+    "cig": null,
+    "ente": "AGENZIA REGIONALE PROTEZIONE AMBIENTE DELLA SARDEGNA",
+    "importo": null,
+    "luogo": "Cagliari",
+    "oggetto": "Servizi di monitoraggio o controllo dell'inquinamento delle acque di superficie – SERVIZIO DI CAMPIONAMENTO DELLE ACQUE DI BALNEAZIONE STAGIONE BALNEARE 2027",
+    "prima_vista": "2026-12-22T14:03:05.159406+00:00",
+    "scadenza": "2027-01-22",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893448-2026": {
+    "cig": null,
+    "ente": "ADISU Puglia",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Servizi di mensa – PROCEDURA DI GARA APERTA PER IL SERVIZIO MENSA IN FAVORE DEGLI STUDENTI DELL'ADISU PUGLIA",
+    "prima_vista": "2026-12-22T14:03:05.159411+00:00",
+    "scadenza": "2027-02-25",
+    "scartata": "esclusa (servizio mensa)"
+  },
+  "T893450-2026": {
+    "cig": null,
+    "ente": "CONSIP SPA",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di consulenza per la gestione di progetti – Servizi specialistici di supporto per la Direzione Centrale per l'organizzazione digitale di INAIL - ID 3031",
+    "prima_vista": "2026-12-22T14:03:05.159420+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893465-2026": {
+    "cig": null,
+    "ente": "ASL BA",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Pompe per infusione – POMPE PER NUTRIZIONE ENTERALE DOMICILIARE ED OSPEDALIERA E RELATIVO MATERIALE DI CONSUMO",
+    "prima_vista": "2026-12-22T14:03:05.159427+00:00",
+    "scadenza": "2027-02-03",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893477-2026": {
+    "cig": null,
+    "ente": "UOC Acquisti e Logistica",
+    "importo": null,
+    "luogo": "PESARO (PU)",
+    "oggetto": "Autoclavi – Procedura aperta, in modalità telematica, finalizzata alla stipula, a lotto unico, di un accordo quadro per l'acquisizione e l'installazione di n. 3 Autoclavi (+ 1 opzionale) per le esigenze della U.O.C. Centrale di Sterilizzazione del PO di Fano e per la fornitura del sistema di tracciabilità per i Presidi AST PU (fasc. 2025/2042).",
+    "prima_vista": "2026-12-22T14:03:05.159436+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893480-2026": {
+    "cig": null,
+    "ente": "Autorità di Sistema Portuale del Mare Adriatico Orientale",
+    "importo": null,
+    "luogo": "Trieste",
+    "oggetto": "Servizi di programmazione di software IT – Servizio di supporto per il Sinfomar di 12 mesi",
+    "prima_vista": "2026-12-22T14:03:05.159443+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893501-2026": {
+    "cig": null,
+    "ente": "SCR PIEMONTE SPA",
+    "importo": null,
+    "luogo": "TORINO",
+    "oggetto": "Apparecchiature audiovisive e televisive – AFFIDAMENTO DELLA FORNITURA CON POSA IN OPERA PER IL NUOVO ALLESTIMENTO MULTIMEDIALE DEL MUSEO NAZIONALE DEL CINEMA DI TORINO (cod. SCR 25067L03)",
+    "prima_vista": "2026-12-22T14:03:05.159451+00:00",
+    "scadenza": "2027-02-05",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893505-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI ASCOLI PICENO",
+    "importo": null,
+    "luogo": "PIAZZA SIMONETTI 36",
+    "oggetto": "Servizi di acquisizione dati – APERTA",
+    "prima_vista": "2026-12-22T14:03:05.159458+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893510-2026": {
+    "cig": null,
+    "ente": "Unione dei Comuni del Coros",
+    "importo": null,
+    "luogo": "Ossi",
+    "oggetto": "Servizi di biblioteche – Appalto servizio gestione Sistema Bibliotecario “Coros Figulinas” (SBCF)",
+    "prima_vista": "2026-12-22T14:03:05.159489+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893522-2026": {
+    "cig": null,
+    "ente": "COMUNE DI RICCIONE",
+    "importo": null,
+    "luogo": "Riccione",
+    "oggetto": "Servizi di assistenza sociale con alloggio – Progetto SAI Riccione - 14 ordinari",
+    "prima_vista": "2026-12-22T14:03:05.159499+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893537-2026": {
+    "cig": null,
+    "ente": "IN.VA. S.P.A.",
+    "importo": null,
+    "luogo": "Brissogne",
+    "oggetto": "Servizi di sgombero neve – Manutenzione stradale invernale - Ed II",
+    "prima_vista": "2026-12-22T14:03:05.159506+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893540-2026": {
+    "cig": null,
+    "ente": "UNIVERSITA' DELLA CALABRIA",
+    "importo": null,
+    "luogo": "Rende",
+    "oggetto": "Materiale per ufficio – App 251_26 - Procedura aperta per l affidamento di un accordo quadro con un unico operatore economico avente ad oggetto la fornitura di cancelleria e simili per le esigenze dell UNICAL",
+    "prima_vista": "2026-12-22T14:03:05.159515+00:00",
+    "scadenza": "2027-02-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893558-2026": {
+    "cig": null,
+    "ente": "ROMA CAPITALE",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di assistenza sociale con alloggio – Procedura aperta finalizzata alla conclusione di un accordo quadro ai sensi art.59, comma 4, lett. a) del D.lgs. 36/2023 e ss.mm.ii., per la realizzazione di servizi di accoglienza in favore di persone adulte singole e/o nuclei familiari/monogenitoriali titolari di accoglienza SAI Sistema di Accoglienza e Integrazione, suddivisa in 2 lotti, per un total",
+    "prima_vista": "2026-12-22T14:03:05.159524+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893560-2026": {
+    "cig": null,
+    "ente": "Comune di Como",
+    "importo": null,
+    "luogo": "COMO",
+    "oggetto": "Servizi di biblioteche, archivi, musei e altri servizi culturali – GARA EUROPEA A PROCEDURA APERTA PER L’APPALTO DEL SERVIZIO DI ACCOGLIENZA E RECEPTION PRESSO I MUSEI CIVICI DI COMO E DEL SERVIZIO DI GESTIONE INFOPOINT TURISTICI – n. 2 LOTTI",
+    "prima_vista": "2026-12-22T14:03:05.159531+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893573-2026": {
+    "cig": null,
+    "ente": "ENPAP - Fondazione Ente Nazionale di Previdenza ed Assistenza per gli Psicologi",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi bancari e di investimento – PROCEDURA APERTA EX ART. 71 D. LGS. 36/2023",
+    "prima_vista": "2026-12-22T14:03:05.159539+00:00",
+    "scadenza": "2027-01-25",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893584-2026": {
+    "cig": null,
+    "ente": "Contarina S.p.A.",
+    "importo": null,
+    "luogo": "SPRESIANO (TV)",
+    "oggetto": "Servizi di analisi – Procedura aperta ai sensi dell'art. 71 del d.lgs. 36/2023 per il servizio di campionamento ed analisi per Contarina SPA mediante tre lotti",
+    "prima_vista": "2026-12-22T14:03:05.159547+00:00",
+    "scadenza": "2027-02-04",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893666-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI FORLI' - CESENA",
+    "importo": null,
+    "luogo": "Forlì",
+    "oggetto": "Servizi di ispezione di ponti – ACCORDO QUADRO 2026/2029 PER SERVIZI DI CENSIMENTO ED ISPEZIONE PONTI E VIADOTTI SUL TERRITORIO PROVINCIALE",
+    "prima_vista": "2026-12-22T14:03:05.159555+00:00",
+    "scadenza": "2027-01-12",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893681-2026": {
+    "cig": null,
+    "ente": "CEM Ambiente S.p.A.",
+    "importo": null,
+    "luogo": "CAVENAGO DI BRIANZA (MB)",
+    "oggetto": "Servizi assicurativi – PROCEDURA APERTA PER AFFIDAMENTO DEI SERVIZI ASSICURATIVI",
+    "prima_vista": "2026-12-22T14:03:05.159561+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893683-2026": {
+    "cig": null,
+    "ente": "INPS",
+    "importo": null,
+    "luogo": "ROMA",
+    "oggetto": "Servizi di trasferimento internazionale di pagamenti – Procedura aperta telematica, indetta ai sensi dell art. 71 del D.lgs. n. 36 2023, volta all affidamento dei Servizi di pagamento all estero delle pensioni INPS e di altre prestazioni, nonche servizi accessori",
+    "prima_vista": "2026-12-22T14:03:05.159569+00:00",
+    "scadenza": "2027-02-04",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893717-2026": {
+    "cig": null,
+    "ente": "ATS DELLA CITTA METROPOLITANA DI MILANO",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Servizi di formazione – GARA EUROPEA A PROCEDURA APERTA SOPRA LA SOGLIA COMUNITARIA, AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023, PER L’AFFIDAMENTO DI UN SERVIZIO DI PROGETTAZIONE ED EROGAZIONE DI ATTIVITÀ FORMATIVE IN MATERIA DI COMPETENZE TRASVERSALI E MANAGERIALI E SALUTE E SICUREZZA DEI LAVORATORI, PER UN PERIODO DI 36 MESI.",
+    "prima_vista": "2026-12-22T14:03:05.159577+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893739-2026": {
+    "cig": null,
+    "ente": "Consorzio di Bonifica Veronese",
+    "importo": null,
+    "luogo": "VERONA (VR)",
+    "oggetto": "Lavori di installazione elettrica di impianti di pompaggio – P165 - PROCEDURA APERTA PER L'AFFIDAMENTO DEI LAVORI ELETTRICI RELATIVI ALL AMMODERNAMENTO IMPIANTISTICO ED EDILE DELLA CENTRALE DI SOLLEVAMENTO IRRIGUO DI CUSTOZA.",
+    "prima_vista": "2026-12-22T14:03:05.159609+00:00",
+    "scadenza": "2027-01-11",
+    "scartata": "fuori regione"
+  },
+  "T893746-2026": {
+    "cig": null,
+    "ente": "ASST DELLA FRANCIACORTA",
+    "importo": null,
+    "luogo": "CHIARI",
+    "oggetto": "Apparecchiature mediche – Procedura aperta per l’acquisto di frigoemoteche intelligenti con relativa assistenza full-risk per un periodo di 84 mesi da espletarsi in forma aggregata tra l’ASST della Franciacorta e l’ASST del Garda",
+    "prima_vista": "2026-12-22T14:03:05.159616+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893751-2026": {
+    "cig": null,
+    "ente": "Universita' Ca' Foscari Venezia",
+    "importo": null,
+    "luogo": "Venezia",
+    "oggetto": "Servizi architettonici, di ingegneria e misurazione – PROCEDURA APERTA SOPRA SOGLIA COMUNITARIA PER L AFFIDAMENTO DEL SERVIZIO DI DIREZIONE LAVORI COORDINAMENTO DELLA SICUREZZA IN FASE DI ESECUZIONE DEI LAVORI DI RESTAURO DELL IMMOBILE STATALE DENOMINATO EX CASERMA PEPE E BELLEMO DA DESTINARSI A NUOVA RESIDENZA UNIVERSITARIACUP: H79I22000300003",
+    "prima_vista": "2026-12-22T14:03:05.159624+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893846-2026": {
+    "cig": null,
+    "ente": "A.O. Sant'Andrea",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di riparazione e manutenzione di attrezzature mediche – FORNITURA DI N.1 LASER COMPRENSIVO DI UN’ULTERIORE APPARECCHIATURA DI BACKUP PER ENUCLEAZIONE E/O VAPORIZZAZIONE DELLA PROSTATA, PER TRATTAMENTO DELLA CALCOLOSI ENDOSCOPICA URETERALE, RENALE E VESCICA",
+    "prima_vista": "2026-12-22T14:03:05.159632+00:00",
+    "scadenza": "2027-01-22",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893850-2026": {
+    "cig": null,
+    "ente": "Azienda Regionale per l'Innovazione e gli Acquisti S.p.A.",
+    "importo": null,
+    "luogo": "MILANO",
+    "oggetto": "Ausili medici – ARIA_2026_005_ - Dispositivi medici per apparato cardiocircolatorio CID C0101 e C0102 (MIDLINE, LPC, PICC, TIVAD)",
+    "prima_vista": "2026-12-22T14:03:05.159640+00:00",
+    "scadenza": "2027-01-21",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893891-2026": {
+    "cig": null,
+    "ente": "COMUNE DI PARETE",
+    "importo": null,
+    "luogo": "PARETE",
+    "oggetto": "Lavori di costruzione di scuole elementari – AFFIDAMENTO LAVORI DI RICOSTRUZIONE DEL PLESSO SCOLASTICO DI VIA FORNO - \"I.C. BASILE DON MILANI\"",
+    "prima_vista": "2026-12-22T14:03:05.159668+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori regione"
+  },
+  "T893892-2026": {
+    "cig": null,
+    "ente": "CENTRO GIUSTIZIA MINORILE DI BOLOGNA",
+    "importo": null,
+    "luogo": "BOLOGNA",
+    "oggetto": "Servizi di mensa – SERVIZIO DI RISTORAZIONE A RIDOTTO IMPATTO AMBIENTALE ISTITUTO PENALE PER MINORENNI DI BOLOGNA",
+    "prima_vista": "2026-12-22T14:03:05.159675+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893899-2026": {
+    "cig": null,
+    "ente": "Comune di Bitonto",
+    "importo": null,
+    "luogo": "Bitonto",
+    "oggetto": "Arredo scolastico – Arredi didattici presso nuovo Polo dell'Infanzia di Via Domenico Urbano",
+    "prima_vista": "2026-12-22T14:03:05.159683+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893915-2026": {
+    "cig": null,
+    "ente": "Consorzio Intercomunale dei Servizi Socio Assistenziali - CIRIE'",
+    "importo": null,
+    "luogo": "Ciriè",
+    "oggetto": "Servizi sociali – GARA EUROPEA A PROCEDURA APERTA TELEMATICA PER L&#8217;APPALTO DEL SERVIZIO DI SUPPORTO PER LA GESTIONE DELLE ATTIVIT&#192; CONNESSE ALL&#8217;EROGAZIONE DELL&#8217;ASSEGNO DI INCLUSIONE E AL SOSTEGNO DELLE PERSONE E DEI NUCLEI CHE SI TROVANO IN SIMILI CONDIZIONI ECONOMICHE. PERIODO: 01.01.2027 &#8211; 31.12.2027. CUP G61H25000430001",
+    "prima_vista": "2026-12-22T14:03:05.159693+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893946-2026": {
+    "cig": null,
+    "ente": "PROVINCIA DI FOGGIA",
+    "importo": null,
+    "luogo": "FOGGIA (FG)",
+    "oggetto": "Servizi di assistenza sociale – GARA N. 3293/2026 - S.U.A. - COMUNE DI SAN SEVERO - PROCEDURA APERTA, AI SENSI DELL'ART. 71 DEL D.LGS. N. 36/2023, FINALIZZATA ALLA CONCLUSIONE DI UN ACCORDO QUADRO CON UN UNICO OPERATORE ECONOMICO, AI SENSI DELL'ART. 59 DEL D. LGS N. 36/2023, PER L'AFFIDAMENTO DEL SERVIZIO DI ASSISTENZA DOMICILIARE (SAD), EX ART. 87 DEL R. REG. N. 4/2007 E DELL'ASSISTENZA DOMICILIA",
+    "prima_vista": "2026-12-22T14:03:05.159701+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893957-2026": {
+    "cig": null,
+    "ente": "AGENZIA DEL DEMANIO DIREZIONE REGIONALE EMILIA ROMAGNA",
+    "importo": null,
+    "luogo": "BOLOGNA",
+    "oggetto": "Servizi di progettazione di edifici – GARA EUROPEA A PROCEDURA APERTA TELEMATICA AI SENSI DEGLI ARTT. 71 E 108, COMMA 2, LETT. B), DEL D.LGS. 31 MARZO 2023, N. 36 E SS.MM.II., PER L'AFFIDAMENTO DEL SERVIZIO DI VERIFICA DEL PROGETTO DI FATTIBILITÀ TECNICO-ECONOMICA E DEL SERVIZIO DI VERIFICA DEL PROGETTO ESECUTIVO (OPZIONALE) AFFERENTI AI LAVORI DI REALIZZAZIONE DELLA “NUOVA CITTADELLA DELLA SICURE",
+    "prima_vista": "2026-12-22T14:03:05.159709+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893958-2026": {
+    "cig": null,
+    "ente": "COMUNE DI BOLOGNA",
+    "importo": null,
+    "luogo": "Bologna",
+    "oggetto": "Prodotti alimentari e prodotti secchi vari – Derrate alimentari per nidi d'infanzia",
+    "prima_vista": "2026-12-22T14:03:05.159717+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893960-2026": {
+    "cig": null,
+    "ente": "CASA LIVORNO E PROVINCIA - S.P.A. - SERVIZIO APPALTI",
+    "importo": null,
+    "luogo": "Livorno",
+    "oggetto": "Servizi di manutenzione di ascensori – Accordo quadro con n. 3 operatori economici per l’affidamento del servizio di manutenzione impianti elevatori",
+    "prima_vista": "2026-12-22T14:03:05.159724+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T893979-2026": {
+    "cig": null,
+    "ente": "European Commission, DG DIGIT - Digital Services",
+    "importo": null,
+    "luogo": "Brussels",
+    "oggetto": "Belgio, Lussemburgo, Francia, Lettonia, Germania, Italia, Spagna, Svezia, Grecia, Romania, Danimarca, Irlanda, Lituania, Ungheria, Slovacchia, Paesi Bassi, Malta, Austria, Slovenia, Estonia, Cechia, Portogallo – Computer portatili – DPS ITS Competition 0025 - 13-14 inch Standard Laptops",
+    "prima_vista": "2026-12-22T14:03:05.159731+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894014-2026": {
+    "cig": null,
+    "ente": "Provincia di Monza e della Brianza",
+    "importo": null,
+    "luogo": "Monza",
+    "oggetto": "Servizi di assistenza sociale senza alloggio – GARA EUROPEA A PROCEDURA APERTA, PER LA GESTIONE DEI SERVIZI EDUCATIVI TERRITORIALI IN FAVORE DEL COMUNE DI ARLUNO, ESPLETATA TRAMITE PIATTAFORMA TELEMATICA “ACQUISTI TELEMATICI” DI DIGITALPA S.R.L., CON IL CRITERIO DELL’OFFERTA ECONOMICAMENTE PIÙ VANTAGGIOSA SULLA BASE DEL MIGLIOR RAPPORTO QUALITÀ/PREZZO",
+    "prima_vista": "2026-12-22T14:03:05.159740+00:00",
+    "scadenza": "2027-01-22",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894025-2026": {
+    "cig": null,
+    "ente": "Irpiniambiente S.p.A.",
+    "importo": null,
+    "luogo": "Avellino",
+    "oggetto": "Apparecchi ed accessori elettrici – PROCEDURA APERTA AI SENSI DELL’ART. 71 DEL D.LGS. 36/2023 PER LA FORNITURA FRAZIONATA DI MATERIALE ELETTRICO E MATERIALE DI FERRAMENTA E TERMOIDRAULICA SUDDIVISI IN LOTTI, PER LA DURATA DI 24 MESI PRESSO LO STIR DI AVELLINO GESTITO DALLA SOCIETA’ IRPINIAMBIENTE S.P.A.",
+    "prima_vista": "2026-12-22T14:03:05.159748+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894068-2026": {
+    "cig": null,
+    "ente": "Roma servizi per la mobilità s.r.l.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di monitoraggio del traffico – PROCEDURA APERTA, AI SENSI DELL’ART. 71, DEL D. LGS. 31 MARZO 2023, N. 36 E SS. MM. E II., PER LA CONCLUSIONE DI UN ACCORDO QUADRO CON QUATTRO OPERATORI ECONOMICI, A NORMA DELL’ART. 59, COMMA 4, LETT. A DEL D. LGS. N. 36/2023 E SS.MM. E II., RELATIVO ALL’AFFIDAMENTO DI ATTIVITÀ DI MISURE DI TRAFFICO ED INDAGINI SULLA MOBILITÀ. CUI: S10735431008 2025 00001.",
+    "prima_vista": "2026-12-22T14:03:05.159756+00:00",
+    "scadenza": "2027-01-28",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894130-2026": {
+    "cig": null,
+    "ente": "A.T.E.R. della Provincia di Vicenza",
+    "importo": null,
+    "luogo": "Vicenza",
+    "oggetto": "Servizi di assicurazione di proprietà – PROCEDURA APERTA PER L&#8217;AFFIDAMENTO DEI SERVIZI DI COPERTURA ASSICURATIVA RELATIVI ALLA &#171;POLIZZA ALL RISKS PATRIMONIO&#187; PER CONTO DELL&#8217;ATER DI VICENZA.",
+    "prima_vista": "2026-12-22T14:03:05.159764+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894150-2026": {
+    "cig": null,
+    "ente": "Acquedotto Pugliese S.p.A.",
+    "importo": null,
+    "luogo": "Bari",
+    "oggetto": "Lavori di costruzione di condotte idriche e fognarie – Appalto dei lavori di completamento del servizio idrico e fognante all’interno dell’abitato di Presicce (LE) – Agglomerato di Lecce",
+    "prima_vista": "2026-12-22T14:03:05.159793+00:00",
+    "scadenza": null,
+    "scartata": "fuori regione"
+  },
+  "T894154-2026": {
+    "cig": null,
+    "ente": "COMUNE DI CHIETI - V SETTORE INGEGNERIA DEL TERRITORIO",
+    "importo": null,
+    "luogo": "CHIETI",
+    "oggetto": "Servizi architettonici e servizi affini – OPERE DI REGIMAZIONE IDRAULICA E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO LOC. S.MARIA &#8211; COD. ReNDiS 13IR113/MT - Procedura aperta, art. 71 D.lgs. 36/2023, per affidamento servizi di redazione PFTE, rel. geologica, progetto esecutivo, CSP con opzione per DL, misura, contabilita e CSE con criterio offerta economicamente piu vantaggiosa sulla base del mig",
+    "prima_vista": "2026-12-22T14:03:05.159801+00:00",
+    "scadenza": "2027-02-08",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894203-2026": {
+    "cig": null,
+    "ente": "Conerobus S.p.A.",
+    "importo": null,
+    "luogo": "ANCONA",
+    "oggetto": "Autobus pubblici – Mezzi di lunghezza da 11,01 mt. a 12,30 mt. alimentazione a metano_Interurbani_Metano - LOTTO 1",
+    "prima_vista": "2026-12-22T14:03:05.159808+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894237-2026": {
+    "cig": null,
+    "ente": "SAL srl – Società Acqua Lodigiana srl",
+    "importo": null,
+    "luogo": "Lodi",
+    "oggetto": "Servizi di riparazione e manutenzione di pompe, valvole, rubinetti, contenitori metallici e macchinari – PROCEDURA APERTA PER AFFIDAMENTO SERVIZIO DI RIPARAZIONE DELLE APPARECCHIATURE ELETTROMECCANICHE IN USO NEGLI IMPIANTI DI ACQUEDOTTO, FOGNATURA E DEPURAZIONE DEL SII DELLA PROVINCIA DI LODI",
+    "prima_vista": "2026-12-22T14:03:05.159816+00:00",
+    "scadenza": "2027-01-27",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894245-2026": {
+    "cig": null,
+    "ente": "COMUNE DI SORSO",
+    "importo": null,
+    "luogo": "Sorso",
+    "oggetto": "Trattamento e smaltimento dei rifiuti – __SERVIZIO DI CONFERIMENTO E TRATTAMENTO (SELEZIONE/PULIZIA E PRESSATURA) IMBALLAGGI IN PLASTICA CER 150102, IMBALLAGGI IN MATERIALI MISTI CER – 150106, PLASTICA DURA CER 200139 E SMALTIMENTO DELLA FR",
+    "prima_vista": "2026-12-22T14:03:05.159824+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894259-2026": {
+    "cig": null,
+    "ente": "UNIONE DEI COMUNI VALLI E DELIZIE",
+    "importo": null,
+    "luogo": "Portomaggiore",
+    "oggetto": "Servizi di mediatori e agenti di assicurazione – Affidamento del servizio di brokeraggio assicurativo per il periodo 01/01/2027 - 31/12/2029 per i Comuni di Argenta, Portomaggiore e Ostellato, e per l’Unione dei Comuni Valli e Delizie",
+    "prima_vista": "2026-12-22T14:03:05.159831+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894288-2026": {
+    "cig": null,
+    "ente": "Provveditorato Interregionale OO.PP. per il Piemonte, Valle d'Aosta e Liguria - Sede di Torino",
+    "importo": null,
+    "luogo": "TORINO (TO)",
+    "oggetto": "Lavori edili – PROCEDURA APERTA PER L'AFFIDAMENTO DEI LAVORI RELATIVI AGLI INTERVENTI DI RIFUNZIONALIZZAZIONE E INTERVENTI STRUTTURALI FINALIZZATI AL MIGLIORAMENTO SISMICO PER IL RIPRISTINO DELLE SEZIONI DETENTIVE DISMESSE DELL'ISTITUTO PENITENZIARIO MINORILE FERRERO APORTI, VIA BERRUTI E FERRERO N. 3 - TORINO.",
+    "prima_vista": "2026-12-22T14:03:05.159876+00:00",
+    "scadenza": "2027-02-01",
+    "scartata": "fuori regione"
+  },
+  "T894295-2026": {
+    "cig": null,
+    "ente": "IN.VA. S.P.A.",
+    "importo": null,
+    "luogo": "Brissogne",
+    "oggetto": "Servizi di smaltimento di rifiuti biologici – AREV - Smaltimento carcasse",
+    "prima_vista": "2026-12-22T14:03:05.159882+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894321-2026": {
+    "cig": null,
+    "ente": "ASL 1 - AVEZZANO-SULMONA-L'AQUILA",
+    "importo": null,
+    "luogo": "L'Aquila",
+    "oggetto": "Vari servizi di ingegneria – Copia di DL-CSE Nuovo Ospedale AZ",
+    "prima_vista": "2026-12-22T14:03:05.159889+00:00",
+    "scadenza": "2027-02-22",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894324-2026": {
+    "cig": null,
+    "ente": "AreaCom - Agenzia regionale dell'Abruzzo per la Committenza",
+    "importo": null,
+    "luogo": "L'Aquila",
+    "oggetto": "Apparecchi cardiovascolari – Gara_2026_PacemakerDefibrillatori",
+    "prima_vista": "2026-12-22T14:03:05.159897+00:00",
+    "scadenza": "2027-03-02",
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894361-2026": {
+    "cig": null,
+    "ente": "Agenzia per i contratti pubblici – ACP - Stazione Unica Appaltante Servizi di architettura e ingegneria",
+    "importo": null,
+    "luogo": "Bolzano / Bozen",
+    "oggetto": "Servizi di ideazione tecnica – AOV SUA-SAI 04 2025 Progettazione esecutiva e coordinamento della sicurezza in fase progettuale, direzione lavori e coordinamento della sicurezza in fase esecutiva per il Risanamento energetico del cantiere comunale di Predoi",
+    "prima_vista": "2026-12-22T14:03:05.159905+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894371-2026": {
+    "cig": null,
+    "ente": "Tangenziale di Napoli S.p.A.",
+    "importo": null,
+    "luogo": "Napoli",
+    "oggetto": "Servizi di monitoraggio e controllo – GARA EUROPEA A PROCEDURA APERTA PER L’AFFIDAMENTO DI SERVIZI DI SORVEGLIANZA DEI SITI DI INTERESSE GEOTECNICO E STRUTTURE DI SOSTEGNO E PRESIDIO DELLA RETE IN GESTIONE A TANGENZIALE DI NAPOLI S.p.A. RICADENTE NEL TERRITORIO NAZIONALE",
+    "prima_vista": "2026-12-22T14:03:05.159913+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894393-2026": {
+    "cig": null,
+    "ente": "Istituto Poligrafico e Zecca dello Stato S.P.A.",
+    "importo": null,
+    "luogo": "Roma",
+    "oggetto": "Servizi di riparazione e manutenzione – Consultazione preliminare di mercato ex art. 77, D.Lgs. n. 36/2023 e s.m.i. - servizio di assistenza tecnica e manutenzione altamente specialistica dell&#8217;alternatore PARTZSCH della centrale di co-trigenerazione (CHP) dello stabilimento di Foggia",
+    "prima_vista": "2026-12-22T14:03:05.159920+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894405-2026": {
+    "cig": null,
+    "ente": "VCO Trasporti",
+    "importo": null,
+    "luogo": "VERBANIA",
+    "oggetto": "Autobus elettrici – PROCEDURA APERTA LA CONCLUSIONE DI UN ACCORDO QUADRO PER LA FORNITURA DI AUTOBUS AD ALIMENTAZIONE ELETTRICA",
+    "prima_vista": "2026-12-22T14:03:05.159928+00:00",
+    "scadenza": null,
+    "scartata": "fuori settore (CPV)"
+  },
+  "T894419-2026": {
+    "cig": null,
+    "ente": "UNIONE DELLA ROMAGNA FAENTINA",
+    "importo": null,
+    "luogo": "Faenza",
+    "oggetto": "Gestione di impianti elettrici – AFFIDAMENTO CONCESSIONE MEDIANTE FINANZA DI PROGETTO DELLA REALIZZAZIONE INTERVENTI MESSA IN SICUREZZA E MIGLIORAMENTO EFFICIENZA IMPIANTI DI PUBBLICA ILLUMINAZIONE E SERVIZI SMART CITY DEL COMUNE DI",
+    "prima_vista": "2026-12-22T14:03:05.159935+00:00",
+    "scadenza": "2027-02-19",
+    "scartata": "fuori settore (CPV)"
+  },
   "_stato": {
     "anac_ultima_pubblicazione": "2026-11-16T12:00:00+00:00"
   }
